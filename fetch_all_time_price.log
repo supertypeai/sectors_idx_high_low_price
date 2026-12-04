@@ -10530,3 +10530,16 @@
 2026-12-04 18:49:24,043 - ERROR: $POOL.JK: possibly delisted; no timezone found
 2026-12-04 18:49:24,630 - ERROR: $POSA.JK: possibly delisted; no timezone found
 2026-12-04 18:49:34,509 - INFO: 19 data are updated on 2026-12-04, the stocks are [{"date":"2026-12-04","price":120,"type":"all_time_low","symbol":"IKPM.JK"},{"date":"2026-12-04","price":120,"type":"52_w_low","symbol":"IKPM.JK"},{"date":"2026-12-04","price":120,"type":"90_d_low","symbol":"IKPM.JK"},{"date":"2026-12-04","price":120,"type":"ytd_low","symbol":"IKPM.JK"},{"date":"2026-12-04","price":97,"type":"52_w_high","symbol":"MANG.JK"},{"date":"2026-12-04","price":97,"type":"90_d_high","symbol":"MANG.JK"},{"date":"2026-12-04","price":97,"type":"ytd_high","symbol":"MANG.JK"},{"date":"2026-12-04","price":2400,"type":"90_d_low","symbol":"MBSS.JK"},{"date":"2026-12-04","price":1155,"type":"90_d_high","symbol":"MKAP.JK"},{"date":"2026-12-04","price":268,"type":"52_w_low","symbol":"NEST.JK"},{"date":"2026-12-04","price":268,"type":"90_d_low","symbol":"NEST.JK"},{"date":"2026-12-04","price":268,"type":"ytd_low","symbol":"NEST.JK"},{"date":"2026-12-04","price":1500,"type":"90_d_low","symbol":"NFCX.JK"},{"date":"2026-12-04","price":3150,"type":"52_w_low","symbol":"PANI.JK"},{"date":"2026-12-04","price":3150,"type":"90_d_low","symbol":"PANI.JK"},{"date":"2026-12-04","price":3150,"type":"ytd_low","symbol":"PANI.JK"},{"date":"2026-12-04","price":128,"type":"52_w_high","symbol":"POLA.JK"},{"date":"2026-12-04","price":128,"type":"90_d_high","symbol":"POLA.JK"},{"date":"2026-12-04","price":128,"type":"ytd_high","symbol":"POLA.JK"}]
+2026-12-04 19:33:21,120 - INFO: Program started
+2026-12-04 19:33:27,223 - ERROR: HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: PURE.JK"}}}
+2026-12-04 19:33:27,358 - ERROR: $PURE.JK: possibly delisted; no timezone found
+2026-12-04 19:33:31,730 - ERROR: HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: RIMO.JK"}}}
+2026-12-04 19:33:31,825 - ERROR: $RIMO.JK: possibly delisted; no timezone found
+2026-12-04 19:33:36,114 - ERROR: $SCPI.JK: possibly delisted; no timezone found
+2026-12-04 19:33:38,855 - ERROR: $SIMA.JK: possibly delisted; no timezone found
+2026-12-04 19:33:43,363 - ERROR: $SMRU.JK: possibly delisted; no timezone found
+2026-12-04 19:33:52,067 - ERROR: $TECH.JK: possibly delisted; no timezone found
+2026-12-04 19:33:57,200 - ERROR: $TRAM.JK: possibly delisted; no timezone found
+2026-12-04 19:33:57,903 - ERROR: $TRIO.JK: possibly delisted; no timezone found
+2026-12-04 19:34:08,317 - ERROR: $WSKT.JK: possibly delisted; no timezone found
+2026-12-04 19:34:16,160 - INFO: 7 data are updated on 2026-12-04, the stocks are [{"date":"2026-12-04","price":1900,"type":"90_d_low","symbol":"SFAN.JK"},{"date":"2026-12-04","price":133,"type":"all_time_low","symbol":"SNLK.JK"},{"date":"2026-12-04","price":133,"type":"52_w_low","symbol":"SNLK.JK"},{"date":"2026-12-04","price":133,"type":"90_d_low","symbol":"SNLK.JK"},{"date":"2026-12-04","price":133,"type":"ytd_low","symbol":"SNLK.JK"},{"date":"2026-12-04","price":895,"type":"90_d_high","symbol":"TALF.JK"},{"date":"2026-12-04","price":775,"type":"90_d_low","symbol":"VICI.JK"}]
