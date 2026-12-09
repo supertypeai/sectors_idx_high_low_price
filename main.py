@@ -52,6 +52,12 @@ def load_older_extremes():
         data = json.load(f)
     return data["basis_date"], pd.DataFrame(data["rows"])
 
+def fetch_applied_splits(supabase, basis_date):
+    # idx_daily_data only changes when the split job stamps applied_on, which can lag the ex-date
+    query = (supabase.table('idx_stock_split').select('symbol,date,split_ratio')
+             .gt('date', basis_date).not_.is_('applied_on', 'null').order('symbol').order('date'))
+    return pd.DataFrame(fetch_all(query), columns=['symbol','date','split_ratio'])
+
 def adjust_for_splits(older, splits):
     # Apply splits that took effect after the basis date, so the frozen values follow the chart
     splits = splits[splits['split_ratio'] > 0]
@@ -204,9 +210,7 @@ def main():
     at_price_hist = pd.DataFrame(fetch_all(supabase.table('idx_all_time_price').select('*').order('symbol').order('type')))
 
     basis_date, older = load_older_extremes()
-    splits = pd.DataFrame(fetch_all(supabase.table('idx_stock_split').select('symbol,date,split_ratio')
-                                    .gt('date', basis_date).lte('date', str(date.today())).order('symbol').order('date')),
-                          columns=['symbol','date','split_ratio'])
+    splits = fetch_applied_splits(supabase, basis_date)
     all_df = keep_older_extremes(all_df, adjust_for_splits(older, splits))
 
     # Remove unchanged all time price data

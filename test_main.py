@@ -64,6 +64,30 @@ def test_split_after_basis_date_adjusts_kept_value():
     assert main.adjust_for_splits(older, splits.iloc[0:0])["price"].tolist() == [1995]
 
 
+def test_only_splits_applied_to_daily_data_are_used():
+    class Query:
+        def __init__(self, table):
+            self.calls = [("table", table)]
+        def __getattr__(self, name):
+            def call(*args):
+                self.calls.append((name, args))
+                return self
+            return call
+        @property
+        def not_(self):
+            self.calls.append(("not_", ()))
+            return self
+        def execute(self):
+            return type("R", (), {"data": []})()
+
+    q = Query("idx_stock_split")
+    supabase = type("S", (), {"table": lambda self, t: q})()
+    assert main.fetch_applied_splits(supabase, "2026-12-09").empty
+    assert ("gt", ("date", "2026-12-09")) in q.calls
+    assert q.calls[q.calls.index(("not_", ())) + 1] == ("is_", ("applied_on", "null"))
+    assert not any(name == "lte" for name, _ in q.calls)
+
+
 def test_zero_older_extremes_are_dropped():
     older = pd.DataFrame([{"symbol": "K", "type": "all_time_low", "date": "2007-04-17", "price": 0},
                           {"symbol": "H", "type": "all_time_low", "date": "2004-08-19", "price": 1}])
