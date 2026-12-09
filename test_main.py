@@ -62,3 +62,10 @@ def test_split_after_basis_date_adjusts_kept_value():
     kept = main.keep_older_extremes(new, adjusted)
     assert kept[["date", "price"]].values.tolist() == [["2018-11-22", 399]]
     assert main.adjust_for_splits(older, splits.iloc[0:0])["price"].tolist() == [1995]
+
+
+def test_zero_older_extremes_are_dropped():
+    older = pd.DataFrame([{"symbol": "K", "type": "all_time_low", "date": "2007-04-17", "price": 0},
+                          {"symbol": "H", "type": "all_time_low", "date": "2004-08-19", "price": 1}])
+    splits = pd.DataFrame([{"symbol": "H", "date": "2026-12-18", "split_ratio": 5.0}])
+    assert main.adjust_for_splits(older, splits).empty

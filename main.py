@@ -58,7 +58,8 @@ def adjust_for_splits(older, splits):
     factor = splits.groupby('symbol')['split_ratio'].prod()
     older = older.copy()
     older['price'] = (older['price'] / older['symbol'].map(factor).fillna(1)).round().astype(int)
-    return older
+    # Like the daily data, a zero price is not a trade (KOPI's seed low is 0, a tiny low can round to 0)
+    return older[older['price'] > 0]
 
 def keep_older_extremes(new_df, older):
     # idx_daily_data starts at DAILY_START, so keep older all time extremes it cannot reproduce
