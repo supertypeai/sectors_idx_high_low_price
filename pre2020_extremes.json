@@ -1,0 +1,4073 @@
+{
+"basis_date": "2026-12-09",
+"rows": [
+{
+"symbol": "AALI.JK",
+"type": "all_time_high",
+"date": "2008-02-26",
+"price": 33635
+},
+{
+"symbol": "AALI.JK",
+"type": "all_time_low",
+"date": "2001-04-20",
+"price": 452
+},
+{
+"symbol": "ABDA.JK",
+"type": "all_time_low",
+"date": "2007-04-04",
+"price": 80
+},
+{
+"symbol": "ACES.JK",
+"type": "all_time_high",
+"date": "2019-07-09",
+"price": 1920
+},
+{
+"symbol": "ACES.JK",
+"type": "all_time_low",
+"date": "2009-01-20",
+"price": 61
+},
+{
+"symbol": "ACST.JK",
+"type": "all_time_high",
+"date": "2015-03-02",
+"price": 3061
+},
+{
+"symbol": "ADES.JK",
+"type": "all_time_low",
+"date": "2008-10-29",
+"price": 133
+},
+{
+"symbol": "ADHI.JK",
+"type": "all_time_high",
+"date": "2013-06-03",
+"price": 3107
+},
+{
+"symbol": "ADHI.JK",
+"type": "all_time_low",
+"date": "2008-11-21",
+"price": 108
+},
+{
+"symbol": "ADMF.JK",
+"type": "all_time_high",
+"date": "2011-06-06",
+"price": 15000
+},
+{
+"symbol": "ADMF.JK",
+"type": "all_time_low",
+"date": "2008-12-02",
+"price": 1250
+},
+{
+"symbol": "ADMG.JK",
+"type": "all_time_high",
+"date": "2011-07-27",
+"price": 1080
+},
+{
+"symbol": "ADMG.JK",
+"type": "all_time_low",
+"date": "2002-10-14",
+"price": 50
+},
+{
+"symbol": "ADRO.JK",
+"type": "all_time_low",
+"date": "2016-01-20",
+"price": 437
+},
+{
+"symbol": "AGRO.JK",
+"type": "all_time_low",
+"date": "2015-09-08",
+"price": 67
+},
+{
+"symbol": "AGRS.JK",
+"type": "all_time_low",
+"date": "2015-08-24",
+"price": 44
+},
+{
+"symbol": "AHAP.JK",
+"type": "all_time_low",
+"date": "2008-10-30",
+"price": 19
+},
+{
+"symbol": "AIMS.JK",
+"type": "all_time_low",
+"date": "2003-10-17",
+"price": 27
+},
+{
+"symbol": "AISA.JK",
+"type": "all_time_high",
+"date": "2014-05-28",
+"price": 2620
+},
+{
+"symbol": "AISA.JK",
+"type": "all_time_low",
+"date": "2004-10-20",
+"price": 83
+},
+{
+"symbol": "AKKU.JK",
+"type": "all_time_high",
+"date": "2016-11-11",
+"price": 242
+},
+{
+"symbol": "AKPI.JK",
+"type": "all_time_high",
+"date": "2011-07-27",
+"price": 2825
+},
+{
+"symbol": "AKPI.JK",
+"type": "all_time_low",
+"date": "2002-10-14",
+"price": 160
+},
+{
+"symbol": "AKRA.JK",
+"type": "all_time_low",
+"date": "2005-09-29",
+"price": 52
+},
+{
+"symbol": "AKSI.JK",
+"type": "all_time_high",
+"date": "2019-12-23",
+"price": 1655
+},
+{
+"symbol": "AKSI.JK",
+"type": "all_time_low",
+"date": "2013-05-21",
+"price": 55
+},
+{
+"symbol": "ALDO.JK",
+"type": "all_time_low",
+"date": "2011-07-14",
+"price": 72
+},
+{
+"symbol": "ALKA.JK",
+"type": "all_time_low",
+"date": "2002-11-14",
+"price": 15
+},
+{
+"symbol": "ALMI.JK",
+"type": "all_time_high",
+"date": "2007-06-21",
+"price": 950
+},
+{
+"symbol": "ALTO.JK",
+"type": "all_time_high",
+"date": "2013-05-20",
+"price": 796
+},
+{
+"symbol": "AMAG.JK",
+"type": "all_time_low",
+"date": "2008-04-04",
+"price": 50
+},
+{
+"symbol": "AMFG.JK",
+"type": "all_time_high",
+"date": "2011-08-01",
+"price": 9300
+},
+{
+"symbol": "AMFG.JK",
+"type": "all_time_low",
+"date": "2002-10-29",
+"price": 875
+},
+{
+"symbol": "AMIN.JK",
+"type": "all_time_high",
+"date": "2018-05-11",
+"price": 540
+},
+{
+"symbol": "AMRT.JK",
+"type": "all_time_low",
+"date": "2009-05-29",
+"price": 28
+},
+{
+"symbol": "ANDI.JK",
+"type": "all_time_high",
+"date": "2019-10-10",
+"price": 610
+},
+{
+"symbol": "ANTM.JK",
+"type": "all_time_low",
+"date": "2015-12-14",
+"price": 285
+},
+{
+"symbol": "APEX.JK",
+"type": "all_time_high",
+"date": "2014-04-11",
+"price": 4350
+},
+{
+"symbol": "APIC.JK",
+"type": "all_time_low",
+"date": "2005-04-26",
+"price": 41
+},
+{
+"symbol": "APII.JK",
+"type": "all_time_high",
+"date": "2014-09-22",
+"price": 490
+},
+{
+"symbol": "APLI.JK",
+"type": "all_time_low",
+"date": "2003-04-03",
+"price": 10
+},
+{
+"symbol": "APLN.JK",
+"type": "all_time_high",
+"date": "2013-03-20",
+"price": 530
+},
+{
+"symbol": "ARII.JK",
+"type": "all_time_high",
+"date": "2011-11-08",
+"price": 1570
+},
+{
+"symbol": "ARKA.JK",
+"type": "all_time_high",
+"date": "2019-12-20",
+"price": 2280
+},
+{
+"symbol": "ARNA.JK",
+"type": "all_time_low",
+"date": "2008-11-21",
+"price": 26
+},
+{
+"symbol": "ARTA.JK",
+"type": "all_time_low",
+"date": "2002-11-05",
+"price": 120
+},
+{
+"symbol": "ARTI.JK",
+"type": "all_time_high",
+"date": "2008-09-03",
+"price": 1440
+},
+{
+"symbol": "ARTO.JK",
+"type": "all_time_low",
+"date": "2016-02-03",
+"price": 12
+},
+{
+"symbol": "ASBI.JK",
+"type": "all_time_low",
+"date": "2008-02-19",
+"price": 66
+},
+{
+"symbol": "ASDM.JK",
+"type": "all_time_low",
+"date": "2009-03-30",
+"price": 49
+},
+{
+"symbol": "ASGR.JK",
+"type": "all_time_low",
+"date": "2008-10-28",
+"price": 163
+},
+{
+"symbol": "ASII.JK",
+"type": "all_time_high",
+"date": "2017-04-25",
+"price": 9350
+},
+{
+"symbol": "ASII.JK",
+"type": "all_time_low",
+"date": "2001-04-23",
+"price": 85
+},
+{
+"symbol": "ASJT.JK",
+"type": "all_time_high",
+"date": "2017-05-03",
+"price": 1044
+},
+{
+"symbol": "ASJT.JK",
+"type": "all_time_low",
+"date": "2017-09-27",
+"price": 8
+},
+{
+"symbol": "ASMI.JK",
+"type": "all_time_high",
+"date": "2019-09-10",
+"price": 1440
+},
+{
+"symbol": "ASRI.JK",
+"type": "all_time_high",
+"date": "2013-03-21",
+"price": 1160
+},
+{
+"symbol": "ASRI.JK",
+"type": "all_time_low",
+"date": "2008-10-13",
+"price": 50
+},
+{
+"symbol": "ASRM.JK",
+"type": "all_time_low",
+"date": "2009-03-03",
+"price": 37
+},
+{
+"symbol": "ASSA.JK",
+"type": "all_time_low",
+"date": "2015-09-30",
+"price": 86
+},
+{
+"symbol": "ATIC.JK",
+"type": "all_time_low",
+"date": "2018-05-02",
+"price": 3
+},
+{
+"symbol": "AUTO.JK",
+"type": "all_time_high",
+"date": "2013-10-28",
+"price": 4775
+},
+{
+"symbol": "AUTO.JK",
+"type": "all_time_low",
+"date": "2002-10-15",
+"price": 191
+},
+{
+"symbol": "BACA.JK",
+"type": "all_time_low",
+"date": "2008-03-18",
+"price": 58
+},
+{
+"symbol": "BAJA.JK",
+"type": "all_time_high",
+"date": "2014-05-09",
+"price": 1705
+},
+{
+"symbol": "BALI.JK",
+"type": "all_time_low",
+"date": "2014-03-13",
+"price": 117
+},
+{
+"symbol": "BAPA.JK",
+"type": "all_time_low",
+"date": "2014-06-03",
+"price": 50
+},
+{
+"symbol": "BAPI.JK",
+"type": "all_time_high",
+"date": "2019-09-16",
+"price": 254
+},
+{
+"symbol": "BATA.JK",
+"type": "all_time_high",
+"date": "2013-09-09",
+"price": 2025
+},
+{
+"symbol": "BAYU.JK",
+"type": "all_time_high",
+"date": "2018-07-02",
+"price": 2800
+},
+{
+"symbol": "BAYU.JK",
+"type": "all_time_low",
+"date": "2003-03-13",
+"price": 35
+},
+{
+"symbol": "BBCA.JK",
+"type": "all_time_low",
+"date": "2004-06-08",
+"price": 175
+},
+{
+"symbol": "BBKP.JK",
+"type": "all_time_high",
+"date": "2013-05-10",
+"price": 705
+},
+{
+"symbol": "BBLD.JK",
+"type": "all_time_high",
+"date": "2014-12-17",
+"price": 2500
+},
+{
+"symbol": "BBLD.JK",
+"type": "all_time_low",
+"date": "2003-01-08",
+"price": 7
+},
+{
+"symbol": "BBNI.JK",
+"type": "all_time_low",
+"date": "2008-11-21",
+"price": 187
+},
+{
+"symbol": "BBRI.JK",
+"type": "all_time_low",
+"date": "2003-11-10",
+"price": 86
+},
+{
+"symbol": "BBRM.JK",
+"type": "all_time_high",
+"date": "2013-01-09",
+"price": 379
+},
+{
+"symbol": "BBTN.JK",
+"type": "all_time_high",
+"date": "2018-03-22",
+"price": 3455
+},
+{
+"symbol": "BBYB.JK",
+"type": "all_time_low",
+"date": "2015-06-10",
+"price": 68
+},
+{
+"symbol": "BCAP.JK",
+"type": "all_time_high",
+"date": "2018-09-14",
+"price": 400
+},
+{
+"symbol": "BCIC.JK",
+"type": "all_time_high",
+"date": "2000-06-30",
+"price": 35000000
+},
+{
+"symbol": "BCIP.JK",
+"type": "all_time_high",
+"date": "2016-09-01",
+"price": 1405
+},
+{
+"symbol": "BDMN.JK",
+"type": "all_time_high",
+"date": "2019-04-11",
+"price": 10000
+},
+{
+"symbol": "BDMN.JK",
+"type": "all_time_low",
+"date": "2003-01-31",
+"price": 776
+},
+{
+"symbol": "BEKS.JK",
+"type": "all_time_high",
+"date": "2016-08-10",
+"price": 201
+},
+{
+"symbol": "BEKS.JK",
+"type": "all_time_low",
+"date": "2005-11-16",
+"price": 15
+},
+{
+"symbol": "BELL.JK",
+"type": "all_time_low",
+"date": "2017-10-10",
+"price": 34
+},
+{
+"symbol": "BEST.JK",
+"type": "all_time_high",
+"date": "2013-05-01",
+"price": 1050
+},
+{
+"symbol": "BFIN.JK",
+"type": "all_time_low",
+"date": "2001-11-14",
+"price": 5
+},
+{
+"symbol": "BHIT.JK",
+"type": "all_time_high",
+"date": "2012-12-11",
+"price": 600
+},
+{
+"symbol": "BIKA.JK",
+"type": "all_time_high",
+"date": "2015-12-22",
+"price": 2170
+},
+{
+"symbol": "BIMA.JK",
+"type": "all_time_high",
+"date": "2001-12-28",
+"price": 750
+},
+{
+"symbol": "BINA.JK",
+"type": "all_time_low",
+"date": "2016-10-27",
+"price": 151
+},
+{
+"symbol": "BIPI.JK",
+"type": "all_time_low",
+"date": "2015-12-03",
+"price": 50
+},
+{
+"symbol": "BIPP.JK",
+"type": "all_time_high",
+"date": "2007-06-07",
+"price": 167
+},
+{
+"symbol": "BIPP.JK",
+"type": "all_time_low",
+"date": "2002-12-03",
+"price": 10
+},
+{
+"symbol": "BIRD.JK",
+"type": "all_time_high",
+"date": "2015-01-15",
+"price": 12500
+},
+{
+"symbol": "BISI.JK",
+"type": "all_time_high",
+"date": "2008-06-20",
+"price": 5450
+},
+{
+"symbol": "BISI.JK",
+"type": "all_time_low",
+"date": "2007-05-28",
+"price": 310
+},
+{
+"symbol": "BJBR.JK",
+"type": "all_time_high",
+"date": "2016-12-20",
+"price": 3500
+},
+{
+"symbol": "BJBR.JK",
+"type": "all_time_low",
+"date": "2015-08-24",
+"price": 563
+},
+{
+"symbol": "BJTM.JK",
+"type": "all_time_low",
+"date": "2013-08-28",
+"price": 295
+},
+{
+"symbol": "BKDP.JK",
+"type": "all_time_high",
+"date": "2007-06-21",
+"price": 345
+},
+{
+"symbol": "BKSL.JK",
+"type": "all_time_high",
+"date": "2007-12-12",
+"price": 772
+},
+{
+"symbol": "BKSW.JK",
+"type": "all_time_high",
+"date": "2015-05-07",
+"price": 627
+},
+{
+"symbol": "BKSW.JK",
+"type": "all_time_low",
+"date": "2003-11-13",
+"price": 33
+},
+{
+"symbol": "BLTA.JK",
+"type": "all_time_high",
+"date": "2007-12-27",
+"price": 1895
+},
+{
+"symbol": "BLTZ.JK",
+"type": "all_time_high",
+"date": "2017-04-13",
+"price": 6050
+},
+{
+"symbol": "BLTZ.JK",
+"type": "all_time_low",
+"date": "2015-05-06",
+"price": 1075
+},
+{
+"symbol": "BLUE.JK",
+"type": "all_time_low",
+"date": "2019-07-08",
+"price": 220
+},
+{
+"symbol": "BMRI.JK",
+"type": "all_time_low",
+"date": "2003-08-06",
+"price": 172
+},
+{
+"symbol": "BMSR.JK",
+"type": "all_time_low",
+"date": "2002-11-29",
+"price": 30
+},
+{
+"symbol": "BMTR.JK",
+"type": "all_time_high",
+"date": "2013-05-17",
+"price": 2800
+},
+{
+"symbol": "BNBA.JK",
+"type": "all_time_low",
+"date": "2008-09-12",
+"price": 40
+},
+{
+"symbol": "BNBR.JK",
+"type": "all_time_high",
+"date": "2000-09-29",
+"price": 7937
+},
+{
+"symbol": "BNGA.JK",
+"type": "all_time_high",
+"date": "2010-12-10",
+"price": 2603
+},
+{
+"symbol": "BNGA.JK",
+"type": "all_time_low",
+"date": "2003-02-06",
+"price": 180
+},
+{
+"symbol": "BNII.JK",
+"type": "all_time_high",
+"date": "2010-12-09",
+"price": 985
+},
+{
+"symbol": "BNLI.JK",
+"type": "all_time_low",
+"date": "2009-03-03",
+"price": 289
+},
+{
+"symbol": "BOGA.JK",
+"type": "all_time_low",
+"date": "2016-12-20",
+"price": 175
+},
+{
+"symbol": "BPFI.JK",
+"type": "all_time_low",
+"date": "2009-06-01",
+"price": 63
+},
+{
+"symbol": "BPII.JK",
+"type": "all_time_low",
+"date": "2014-10-01",
+"price": 37
+},
+{
+"symbol": "BPTR.JK",
+"type": "all_time_low",
+"date": "2019-03-21",
+"price": 39
+},
+{
+"symbol": "BRAM.JK",
+"type": "all_time_high",
+"date": "2017-08-10",
+"price": 21600
+},
+{
+"symbol": "BRAM.JK",
+"type": "all_time_low",
+"date": "2003-01-31",
+"price": 355
+},
+{
+"symbol": "BRMS.JK",
+"type": "all_time_low",
+"date": "2015-07-28",
+"price": 43
+},
+{
+"symbol": "BRNA.JK",
+"type": "all_time_high",
+"date": "2018-03-05",
+"price": 1860
+},
+{
+"symbol": "BRNA.JK",
+"type": "all_time_low",
+"date": "2008-12-03",
+"price": 44
+},
+{
+"symbol": "BRPT.JK",
+"type": "all_time_low",
+"date": "2002-10-14",
+"price": 2
+},
+{
+"symbol": "BSDE.JK",
+"type": "all_time_high",
+"date": "2016-08-11",
+"price": 2380
+},
+{
+"symbol": "BSDE.JK",
+"type": "all_time_low",
+"date": "2009-03-17",
+"price": 65
+},
+{
+"symbol": "BSIM.JK",
+"type": "all_time_low",
+"date": "2011-09-26",
+"price": 207
+},
+{
+"symbol": "BSSR.JK",
+"type": "all_time_low",
+"date": "2016-05-20",
+"price": 955
+},
+{
+"symbol": "BSWD.JK",
+"type": "all_time_low",
+"date": "2003-02-05",
+"price": 74
+},
+{
+"symbol": "BTEK.JK",
+"type": "all_time_high",
+"date": "2019-03-27",
+"price": 210
+},
+{
+"symbol": "BTON.JK",
+"type": "all_time_low",
+"date": "2002-11-18",
+"price": 26
+},
+{
+"symbol": "BTPN.JK",
+"type": "all_time_high",
+"date": "2013-05-10",
+"price": 6050
+},
+{
+"symbol": "BTPN.JK",
+"type": "all_time_low",
+"date": "2009-02-16",
+"price": 181
+},
+{
+"symbol": "BUDI.JK",
+"type": "all_time_high",
+"date": "2007-08-09",
+"price": 435
+},
+{
+"symbol": "BUDI.JK",
+"type": "all_time_low",
+"date": "2004-06-14",
+"price": 46
+},
+{
+"symbol": "BUKK.JK",
+"type": "all_time_low",
+"date": "2016-04-20",
+"price": 435
+},
+{
+"symbol": "BULL.JK",
+"type": "all_time_high",
+"date": "2011-05-23",
+"price": 1187
+},
+{
+"symbol": "BULL.JK",
+"type": "all_time_low",
+"date": "2015-08-24",
+"price": 49
+},
+{
+"symbol": "BUMI.JK",
+"type": "all_time_high",
+"date": "2008-06-10",
+"price": 8750
+},
+{
+"symbol": "BUMI.JK",
+"type": "all_time_low",
+"date": "2002-09-23",
+"price": 15
+},
+{
+"symbol": "BVIC.JK",
+"type": "all_time_high",
+"date": "2017-06-14",
+"price": 340
+},
+{
+"symbol": "BVIC.JK",
+"type": "all_time_low",
+"date": "2001-11-26",
+"price": 16
+},
+{
+"symbol": "BWPT.JK",
+"type": "all_time_high",
+"date": "2012-04-10",
+"price": 1488
+},
+{
+"symbol": "BYAN.JK",
+"type": "all_time_low",
+"date": "2008-12-03",
+"price": 80
+},
+{
+"symbol": "CAKK.JK",
+"type": "all_time_high",
+"date": "2019-03-28",
+"price": 444
+},
+{
+"symbol": "CAMP.JK",
+"type": "all_time_high",
+"date": "2017-12-29",
+"price": 1855
+},
+{
+"symbol": "CANI.JK",
+"type": "all_time_high",
+"date": "2016-12-30",
+"price": 2180
+},
+{
+"symbol": "CARS.JK",
+"type": "all_time_high",
+"date": "2019-01-02",
+"price": 286
+},
+{
+"symbol": "CASA.JK",
+"type": "all_time_low",
+"date": "2016-07-19",
+"price": 67
+},
+{
+"symbol": "CEKA.JK",
+"type": "all_time_low",
+"date": "2001-12-19",
+"price": 77
+},
+{
+"symbol": "CENT.JK",
+"type": "all_time_low",
+"date": "2005-12-28",
+"price": 5
+},
+{
+"symbol": "CFIN.JK",
+"type": "all_time_high",
+"date": "2011-08-02",
+"price": 827
+},
+{
+"symbol": "CFIN.JK",
+"type": "all_time_low",
+"date": "2003-07-04",
+"price": 98
+},
+{
+"symbol": "CINT.JK",
+"type": "all_time_high",
+"date": "2014-10-07",
+"price": 400
+},
+{
+"symbol": "CITA.JK",
+"type": "all_time_low",
+"date": "2006-09-08",
+"price": 108
+},
+{
+"symbol": "CITY.JK",
+"type": "all_time_high",
+"date": "2018-10-17",
+"price": 585
+},
+{
+"symbol": "CLAY.JK",
+"type": "all_time_high",
+"date": "2019-10-21",
+"price": 5575
+},
+{
+"symbol": "CLEO.JK",
+"type": "all_time_low",
+"date": "2017-05-05",
+"price": 16
+},
+{
+"symbol": "CLPI.JK",
+"type": "all_time_high",
+"date": "2011-07-20",
+"price": 2800
+},
+{
+"symbol": "CLPI.JK",
+"type": "all_time_low",
+"date": "2011-01-24",
+"price": 290
+},
+{
+"symbol": "CMNP.JK",
+"type": "all_time_low",
+"date": "2001-11-30",
+"price": 163
+},
+{
+"symbol": "CMPP.JK",
+"type": "all_time_high",
+"date": "2017-09-25",
+"price": 1641
+},
+{
+"symbol": "CMPP.JK",
+"type": "all_time_low",
+"date": "2010-09-30",
+"price": 37
+},
+{
+"symbol": "CNKO.JK",
+"type": "all_time_high",
+"date": "2012-11-27",
+"price": 485
+},
+{
+"symbol": "CNTX.JK",
+"type": "all_time_high",
+"date": "2016-08-29",
+"price": 1100
+},
+{
+"symbol": "COCO.JK",
+"type": "all_time_high",
+"date": "2019-12-30",
+"price": 1030
+},
+{
+"symbol": "CPIN.JK",
+"type": "all_time_high",
+"date": "2019-01-15",
+"price": 8825
+},
+{
+"symbol": "CPIN.JK",
+"type": "all_time_low",
+"date": "2005-11-28",
+"price": 28
+},
+{
+"symbol": "CPRO.JK",
+"type": "all_time_high",
+"date": "2007-07-23",
+"price": 770
+},
+{
+"symbol": "CSAP.JK",
+"type": "all_time_low",
+"date": "2010-05-25",
+"price": 72
+},
+{
+"symbol": "CSIS.JK",
+"type": "all_time_high",
+"date": "2018-05-15",
+"price": 2100
+},
+{
+"symbol": "CTBN.JK",
+"type": "all_time_low",
+"date": "2005-03-14",
+"price": 640
+},
+{
+"symbol": "CTRA.JK",
+"type": "all_time_high",
+"date": "2016-08-22",
+"price": 1745
+},
+{
+"symbol": "CTRA.JK",
+"type": "all_time_low",
+"date": "2002-10-14",
+"price": 27
+},
+{
+"symbol": "CTTH.JK",
+"type": "all_time_high",
+"date": "2002-04-11",
+"price": 255
+},
+{
+"symbol": "DART.JK",
+"type": "all_time_high",
+"date": "2013-06-03",
+"price": 1050
+},
+{
+"symbol": "DART.JK",
+"type": "all_time_low",
+"date": "2007-01-10",
+"price": 19
+},
+{
+"symbol": "DEFI.JK",
+"type": "all_time_low",
+"date": "2003-04-16",
+"price": 8
+},
+{
+"symbol": "DEWA.JK",
+"type": "all_time_low",
+"date": "2008-10-27",
+"price": 50
+},
+{
+"symbol": "DFAM.JK",
+"type": "all_time_high",
+"date": "2018-10-19",
+"price": 1385
+},
+{
+"symbol": "DGIK.JK",
+"type": "all_time_high",
+"date": "2013-05-31",
+"price": 285
+},
+{
+"symbol": "DGIK.JK",
+"type": "all_time_low",
+"date": "2008-10-20",
+"price": 50
+},
+{
+"symbol": "DILD.JK",
+"type": "all_time_high",
+"date": "2010-08-19",
+"price": 710
+},
+{
+"symbol": "DILD.JK",
+"type": "all_time_low",
+"date": "2002-10-15",
+"price": 8
+},
+{
+"symbol": "DKFT.JK",
+"type": "all_time_low",
+"date": "2011-07-25",
+"price": 27
+},
+{
+"symbol": "DLTA.JK",
+"type": "all_time_high",
+"date": "2014-09-12",
+"price": 8500
+},
+{
+"symbol": "DLTA.JK",
+"type": "all_time_low",
+"date": "2002-10-03",
+"price": 160
+},
+{
+"symbol": "DMAS.JK",
+"type": "all_time_high",
+"date": "2019-11-14",
+"price": 356
+},
+{
+"symbol": "DMAS.JK",
+"type": "all_time_low",
+"date": "2018-09-05",
+"price": 117
+},
+{
+"symbol": "DNET.JK",
+"type": "all_time_low",
+"date": "2002-07-25",
+"price": 13
+},
+{
+"symbol": "DOID.JK",
+"type": "all_time_high",
+"date": "2009-08-27",
+"price": 2142
+},
+{
+"symbol": "DOID.JK",
+"type": "all_time_low",
+"date": "2002-08-19",
+"price": 19
+},
+{
+"symbol": "DPNS.JK",
+"type": "all_time_high",
+"date": "2011-09-15",
+"price": 1100
+},
+{
+"symbol": "DPUM.JK",
+"type": "all_time_high",
+"date": "2016-02-12",
+"price": 1730
+},
+{
+"symbol": "DSFI.JK",
+"type": "all_time_high",
+"date": "2001-01-22",
+"price": 650
+},
+{
+"symbol": "DSFI.JK",
+"type": "all_time_low",
+"date": "2003-03-10",
+"price": 50
+},
+{
+"symbol": "DSSA.JK",
+"type": "all_time_low",
+"date": "2009-12-10",
+"price": 6
+},
+{
+"symbol": "DUTI.JK",
+"type": "all_time_high",
+"date": "2019-04-10",
+"price": 8275
+},
+{
+"symbol": "DUTI.JK",
+"type": "all_time_low",
+"date": "2002-01-09",
+"price": 235
+},
+{
+"symbol": "DVLA.JK",
+"type": "all_time_high",
+"date": "2013-06-03",
+"price": 4175
+},
+{
+"symbol": "DVLA.JK",
+"type": "all_time_low",
+"date": "2002-07-26",
+"price": 190
+},
+{
+"symbol": "DWGL.JK",
+"type": "all_time_low",
+"date": "2019-01-03",
+"price": 68
+},
+{
+"symbol": "DYAN.JK",
+"type": "all_time_high",
+"date": "2013-03-25",
+"price": 500
+},
+{
+"symbol": "EAST.JK",
+"type": "all_time_high",
+"date": "2019-08-14",
+"price": 236
+},
+{
+"symbol": "ECII.JK",
+"type": "all_time_high",
+"date": "2013-07-03",
+"price": 4100
+},
+{
+"symbol": "EKAD.JK",
+"type": "all_time_low",
+"date": "2008-10-30",
+"price": 11
+},
+{
+"symbol": "ELSA.JK",
+"type": "all_time_low",
+"date": "2008-11-21",
+"price": 106
+},
+{
+"symbol": "ELTY.JK",
+"type": "all_time_high",
+"date": "2008-02-27",
+"price": 7000
+},
+{
+"symbol": "EMDE.JK",
+"type": "all_time_high",
+"date": "2017-08-30",
+"price": 330
+},
+{
+"symbol": "EMTK.JK",
+"type": "all_time_low",
+"date": "2010-03-02",
+"price": 48
+},
+{
+"symbol": "ENRG.JK",
+"type": "all_time_high",
+"date": "2007-12-27",
+"price": 11544
+},
+{
+"symbol": "ENRG.JK",
+"type": "all_time_low",
+"date": "2018-12-21",
+"price": 50
+},
+{
+"symbol": "EPMT.JK",
+"type": "all_time_high",
+"date": "2013-12-19",
+"price": 4000
+},
+{
+"symbol": "EPMT.JK",
+"type": "all_time_low",
+"date": "2008-11-21",
+"price": 207
+},
+{
+"symbol": "ERAA.JK",
+"type": "all_time_low",
+"date": "2015-08-24",
+"price": 73
+},
+{
+"symbol": "ERTX.JK",
+"type": "all_time_low",
+"date": "2010-09-24",
+"price": 6
+},
+{
+"symbol": "ESIP.JK",
+"type": "all_time_high",
+"date": "2019-11-22",
+"price": 575
+},
+{
+"symbol": "ESSA.JK",
+"type": "all_time_low",
+"date": "2012-02-01",
+"price": 63
+},
+{
+"symbol": "ESTI.JK",
+"type": "all_time_high",
+"date": "2001-07-23",
+"price": 415
+},
+{
+"symbol": "EXCL.JK",
+"type": "all_time_high",
+"date": "2012-10-19",
+"price": 7299
+},
+{
+"symbol": "EXCL.JK",
+"type": "all_time_low",
+"date": "2008-10-30",
+"price": 739
+},
+{
+"symbol": "FAST.JK",
+"type": "all_time_high",
+"date": "2013-07-22",
+"price": 1725
+},
+{
+"symbol": "FAST.JK",
+"type": "all_time_low",
+"date": "2004-10-20",
+"price": 69
+},
+{
+"symbol": "FASW.JK",
+"type": "all_time_high",
+"date": "2018-08-08",
+"price": 8875
+},
+{
+"symbol": "FASW.JK",
+"type": "all_time_low",
+"date": "2003-03-27",
+"price": 340
+},
+{
+"symbol": "FIRE.JK",
+"type": "all_time_high",
+"date": "2019-05-17",
+"price": 14050
+},
+{
+"symbol": "FISH.JK",
+"type": "all_time_low",
+"date": "2002-03-26",
+"price": 120
+},
+{
+"symbol": "FITT.JK",
+"type": "all_time_low",
+"date": "2019-11-19",
+"price": 50
+},
+{
+"symbol": "FMII.JK",
+"type": "all_time_low",
+"date": "2006-07-17",
+"price": 19
+},
+{
+"symbol": "FORU.JK",
+"type": "all_time_low",
+"date": "2008-05-12",
+"price": 50
+},
+{
+"symbol": "FORZ.JK",
+"type": "all_time_high",
+"date": "2019-09-30",
+"price": 990
+},
+{
+"symbol": "FORZ.JK",
+"type": "all_time_low",
+"date": "2019-12-09",
+"price": 50
+},
+{
+"symbol": "FPNI.JK",
+"type": "all_time_low",
+"date": "2009-02-16",
+"price": 51
+},
+{
+"symbol": "FREN.JK",
+"type": "all_time_high",
+"date": "2006-11-29",
+"price": 7570
+},
+{
+"symbol": "FUJI.JK",
+"type": "all_time_low",
+"date": "2019-11-28",
+"price": 92
+},
+{
+"symbol": "GDST.JK",
+"type": "all_time_high",
+"date": "2018-06-26",
+"price": 284
+},
+{
+"symbol": "GDYR.JK",
+"type": "all_time_low",
+"date": "2003-05-12",
+"price": 300
+},
+{
+"symbol": "GEMA.JK",
+"type": "all_time_low",
+"date": "2006-06-09",
+"price": 8
+},
+{
+"symbol": "GEMS.JK",
+"type": "all_time_low",
+"date": "2015-08-06",
+"price": 1250
+},
+{
+"symbol": "GGRM.JK",
+"type": "all_time_high",
+"date": "2019-03-04",
+"price": 100975
+},
+{
+"symbol": "GGRM.JK",
+"type": "all_time_low",
+"date": "2008-10-29",
+"price": 3500
+},
+{
+"symbol": "GGRP.JK",
+"type": "all_time_high",
+"date": "2019-09-19",
+"price": 1080
+},
+{
+"symbol": "GHON.JK",
+"type": "all_time_low",
+"date": "2018-07-06",
+"price": 880
+},
+{
+"symbol": "GIAA.JK",
+"type": "all_time_high",
+"date": "2012-07-17",
+"price": 709
+},
+{
+"symbol": "GJTL.JK",
+"type": "all_time_high",
+"date": "2013-07-22",
+"price": 3675
+},
+{
+"symbol": "GJTL.JK",
+"type": "all_time_low",
+"date": "2008-10-28",
+"price": 141
+},
+{
+"symbol": "GLOB.JK",
+"type": "all_time_high",
+"date": "2013-05-28",
+"price": 2275
+},
+{
+"symbol": "GMFI.JK",
+"type": "all_time_high",
+"date": "2017-10-10",
+"price": 410
+},
+{
+"symbol": "GMTD.JK",
+"type": "all_time_low",
+"date": "2008-12-30",
+"price": 14
+},
+{
+"symbol": "GOLD.JK",
+"type": "all_time_low",
+"date": "2015-07-27",
+"price": 96
+},
+{
+"symbol": "GPRA.JK",
+"type": "all_time_high",
+"date": "2014-08-08",
+"price": 385
+},
+{
+"symbol": "GSMF.JK",
+"type": "all_time_low",
+"date": "2002-12-03",
+"price": 10
+},
+{
+"symbol": "GTBO.JK",
+"type": "all_time_high",
+"date": "2012-09-17",
+"price": 7300
+},
+{
+"symbol": "GTBO.JK",
+"type": "all_time_low",
+"date": "2010-06-03",
+"price": 51
+},
+{
+"symbol": "GWSA.JK",
+"type": "all_time_high",
+"date": "2013-03-21",
+"price": 315
+},
+{
+"symbol": "GZCO.JK",
+"type": "all_time_low",
+"date": "2018-12-11",
+"price": 50
+},
+{
+"symbol": "HADE.JK",
+"type": "all_time_high",
+"date": "2008-01-09",
+"price": 310
+},
+{
+"symbol": "HADE.JK",
+"type": "all_time_low",
+"date": "2004-08-19",
+"price": 1
+},
+{
+"symbol": "HDIT.JK",
+"type": "all_time_high",
+"date": "2019-07-15",
+"price": 980
+},
+{
+"symbol": "HDTX.JK",
+"type": "all_time_high",
+"date": "2012-11-29",
+"price": 1000
+},
+{
+"symbol": "HDTX.JK",
+"type": "all_time_low",
+"date": "2002-09-03",
+"price": 75
+},
+{
+"symbol": "HELI.JK",
+"type": "all_time_high",
+"date": "2018-04-05",
+"price": 760
+},
+{
+"symbol": "HERO.JK",
+"type": "all_time_high",
+"date": "2012-04-12",
+"price": 7240
+},
+{
+"symbol": "HERO.JK",
+"type": "all_time_low",
+"date": "2001-12-13",
+"price": 60
+},
+{
+"symbol": "HEXA.JK",
+"type": "all_time_high",
+"date": "2012-03-19",
+"price": 11500
+},
+{
+"symbol": "HEXA.JK",
+"type": "all_time_low",
+"date": "2002-10-14",
+"price": 61
+},
+{
+"symbol": "HITS.JK",
+"type": "all_time_high",
+"date": "2005-09-29",
+"price": 2985
+},
+{
+"symbol": "HMSP.JK",
+"type": "all_time_high",
+"date": "2018-01-23",
+"price": 5550
+},
+{
+"symbol": "HMSP.JK",
+"type": "all_time_low",
+"date": "2007-09-26",
+"price": 32
+},
+{
+"symbol": "HRME.JK",
+"type": "all_time_high",
+"date": "2019-12-26",
+"price": 1295
+},
+{
+"symbol": "HRTA.JK",
+"type": "all_time_low",
+"date": "2019-12-09",
+"price": 170
+},
+{
+"symbol": "HRUM.JK",
+"type": "all_time_low",
+"date": "2016-01-22",
+"price": 117
+},
+{
+"symbol": "IBFN.JK",
+"type": "all_time_high",
+"date": "2018-05-02",
+"price": 2648
+},
+{
+"symbol": "IBST.JK",
+"type": "all_time_low",
+"date": "2012-08-31",
+"price": 1164
+},
+{
+"symbol": "ICBP.JK",
+"type": "all_time_low",
+"date": "2002-10-15",
+"price": 237
+},
+{
+"symbol": "ICON.JK",
+"type": "all_time_high",
+"date": "2007-03-26",
+"price": 765
+},
+{
+"symbol": "IDPR.JK",
+"type": "all_time_high",
+"date": "2015-12-10",
+"price": 1750
+},
+{
+"symbol": "IFII.JK",
+"type": "all_time_high",
+"date": "2019-12-16",
+"price": 466
+},
+{
+"symbol": "IGAR.JK",
+"type": "all_time_high",
+"date": "2016-07-11",
+"price": 840
+},
+{
+"symbol": "IGAR.JK",
+"type": "all_time_low",
+"date": "2008-10-23",
+"price": 50
+},
+{
+"symbol": "IKAI.JK",
+"type": "all_time_high",
+"date": "2008-08-04",
+"price": 907
+},
+{
+"symbol": "IKBI.JK",
+"type": "all_time_low",
+"date": "2005-10-14",
+"price": 61
+},
+{
+"symbol": "IMAS.JK",
+"type": "all_time_high",
+"date": "2012-04-16",
+"price": 8883
+},
+{
+"symbol": "IMAS.JK",
+"type": "all_time_low",
+"date": "2002-10-14",
+"price": 213
+},
+{
+"symbol": "IMJS.JK",
+"type": "all_time_high",
+"date": "2019-02-01",
+"price": 912
+},
+{
+"symbol": "IMPC.JK",
+"type": "all_time_low",
+"date": "2014-12-17",
+"price": 39
+},
+{
+"symbol": "INAF.JK",
+"type": "all_time_low",
+"date": "2008-10-27",
+"price": 50
+},
+{
+"symbol": "INAI.JK",
+"type": "all_time_high",
+"date": "2018-06-20",
+"price": 640
+},
+{
+"symbol": "INAI.JK",
+"type": "all_time_low",
+"date": "2008-10-29",
+"price": 20
+},
+{
+"symbol": "INCF.JK",
+"type": "all_time_high",
+"date": "2010-12-29",
+"price": 3275
+},
+{
+"symbol": "INCI.JK",
+"type": "all_time_low",
+"date": "2008-12-11",
+"price": 52
+},
+{
+"symbol": "INCO.JK",
+"type": "all_time_high",
+"date": "2007-11-02",
+"price": 11700
+},
+{
+"symbol": "INCO.JK",
+"type": "all_time_low",
+"date": "2005-11-15",
+"price": 1130
+},
+{
+"symbol": "INDF.JK",
+"type": "all_time_high",
+"date": "2016-09-29",
+"price": 9200
+},
+{
+"symbol": "INDF.JK",
+"type": "all_time_low",
+"date": "2002-10-15",
+"price": 475
+},
+{
+"symbol": "INDR.JK",
+"type": "all_time_low",
+"date": "2009-02-04",
+"price": 320
+},
+{
+"symbol": "INDS.JK",
+"type": "all_time_low",
+"date": "2001-09-20",
+"price": 3
+},
+{
+"symbol": "INDX.JK",
+"type": "all_time_high",
+"date": "2001-08-09",
+"price": 18500
+},
+{
+"symbol": "INDX.JK",
+"type": "all_time_low",
+"date": "2006-08-23",
+"price": 30
+},
+{
+"symbol": "INDY.JK",
+"type": "all_time_high",
+"date": "2011-01-04",
+"price": 5550
+},
+{
+"symbol": "INDY.JK",
+"type": "all_time_low",
+"date": "2015-12-15",
+"price": 105
+},
+{
+"symbol": "INKP.JK",
+"type": "all_time_high",
+"date": "2018-06-21",
+"price": 20700
+},
+{
+"symbol": "INKP.JK",
+"type": "all_time_low",
+"date": "2002-10-15",
+"price": 100
+},
+{
+"symbol": "INOV.JK",
+"type": "all_time_high",
+"date": "2019-09-04",
+"price": 480
+},
+{
+"symbol": "INPC.JK",
+"type": "all_time_high",
+"date": "2005-01-05",
+"price": 1106
+},
+{
+"symbol": "INPC.JK",
+"type": "all_time_low",
+"date": "2002-03-25",
+"price": 29
+},
+{
+"symbol": "INPP.JK",
+"type": "all_time_high",
+"date": "2019-01-29",
+"price": 1285
+},
+{
+"symbol": "INPP.JK",
+"type": "all_time_low",
+"date": "2010-04-13",
+"price": 85
+},
+{
+"symbol": "INRU.JK",
+"type": "all_time_high",
+"date": "2012-11-26",
+"price": 1400
+},
+{
+"symbol": "INRU.JK",
+"type": "all_time_low",
+"date": "2009-01-21",
+"price": 140
+},
+{
+"symbol": "INTA.JK",
+"type": "all_time_high",
+"date": "2012-04-02",
+"price": 842
+},
+{
+"symbol": "INTD.JK",
+"type": "all_time_high",
+"date": "2018-02-15",
+"price": 890
+},
+{
+"symbol": "INTD.JK",
+"type": "all_time_low",
+"date": "2004-07-22",
+"price": 17
+},
+{
+"symbol": "INTP.JK",
+"type": "all_time_high",
+"date": "2014-07-10",
+"price": 27500
+},
+{
+"symbol": "INTP.JK",
+"type": "all_time_low",
+"date": "2002-10-15",
+"price": 575
+},
+{
+"symbol": "IPCC.JK",
+"type": "all_time_high",
+"date": "2018-10-25",
+"price": 1760
+},
+{
+"symbol": "IPOL.JK",
+"type": "all_time_high",
+"date": "2010-07-09",
+"price": 310
+},
+{
+"symbol": "IPTV.JK",
+"type": "all_time_high",
+"date": "2019-09-05",
+"price": 640
+},
+{
+"symbol": "ISSP.JK",
+"type": "all_time_low",
+"date": "2018-10-11",
+"price": 65
+},
+{
+"symbol": "ITMA.JK",
+"type": "all_time_low",
+"date": "2010-12-28",
+"price": 18
+},
+{
+"symbol": "ITMG.JK",
+"type": "all_time_high",
+"date": "2011-01-04",
+"price": 57950
+},
+{
+"symbol": "ITMG.JK",
+"type": "all_time_low",
+"date": "2016-02-02",
+"price": 4675
+},
+{
+"symbol": "JAST.JK",
+"type": "all_time_high",
+"date": "2019-11-14",
+"price": 2270
+},
+{
+"symbol": "JAWA.JK",
+"type": "all_time_high",
+"date": "2011-07-27",
+"price": 560
+},
+{
+"symbol": "JAYA.JK",
+"type": "all_time_high",
+"date": "2019-02-26",
+"price": 713
+},
+{
+"symbol": "JECC.JK",
+"type": "all_time_low",
+"date": "2002-08-26",
+"price": 25
+},
+{
+"symbol": "JGLE.JK",
+"type": "all_time_high",
+"date": "2017-02-02",
+"price": 490
+},
+{
+"symbol": "JIHD.JK",
+"type": "all_time_low",
+"date": "2009-01-20",
+"price": 160
+},
+{
+"symbol": "JKON.JK",
+"type": "all_time_high",
+"date": "2015-07-15",
+"price": 1070
+},
+{
+"symbol": "JKSW.JK",
+"type": "all_time_high",
+"date": "2007-07-20",
+"price": 700
+},
+{
+"symbol": "JKSW.JK",
+"type": "all_time_low",
+"date": "2002-10-08",
+"price": 10
+},
+{
+"symbol": "JMAS.JK",
+"type": "all_time_high",
+"date": "2018-07-13",
+"price": 1200
+},
+{
+"symbol": "JPFA.JK",
+"type": "all_time_high",
+"date": "2019-02-01",
+"price": 3100
+},
+{
+"symbol": "JPFA.JK",
+"type": "all_time_low",
+"date": "2002-09-18",
+"price": 16
+},
+{
+"symbol": "JRPT.JK",
+"type": "all_time_low",
+"date": "2005-12-05",
+"price": 64
+},
+{
+"symbol": "JSMR.JK",
+"type": "all_time_high",
+"date": "2015-01-02",
+"price": 7233
+},
+{
+"symbol": "JSMR.JK",
+"type": "all_time_low",
+"date": "2008-10-28",
+"price": 608
+},
+{
+"symbol": "JSPT.JK",
+"type": "all_time_low",
+"date": "2004-08-26",
+"price": 500
+},
+{
+"symbol": "JTPE.JK",
+"type": "all_time_low",
+"date": "2005-09-20",
+"price": 1
+},
+{
+"symbol": "KAEF.JK",
+"type": "all_time_low",
+"date": "2008-12-04",
+"price": 65
+},
+{
+"symbol": "KARW.JK",
+"type": "all_time_low",
+"date": "2019-09-05",
+"price": 50
+},
+{
+"symbol": "KBLI.JK",
+"type": "all_time_high",
+"date": "2017-04-11",
+"price": 865
+},
+{
+"symbol": "KBLI.JK",
+"type": "all_time_low",
+"date": "2006-07-05",
+"price": 50
+},
+{
+"symbol": "KBLM.JK",
+"type": "all_time_high",
+"date": "2016-11-01",
+"price": 650
+},
+{
+"symbol": "KBLM.JK",
+"type": "all_time_low",
+"date": "2003-01-21",
+"price": 40
+},
+{
+"symbol": "KBLV.JK",
+"type": "all_time_high",
+"date": "2014-09-25",
+"price": 3800
+},
+{
+"symbol": "KDSI.JK",
+"type": "all_time_low",
+"date": "2008-11-20",
+"price": 15
+},
+{
+"symbol": "KIAS.JK",
+"type": "all_time_high",
+"date": "2010-03-30",
+"price": 520
+},
+{
+"symbol": "KICI.JK",
+"type": "all_time_low",
+"date": "2010-04-05",
+"price": 25
+},
+{
+"symbol": "KIJA.JK",
+"type": "all_time_high",
+"date": "2013-05-28",
+"price": 405
+},
+{
+"symbol": "KIJA.JK",
+"type": "all_time_low",
+"date": "2002-09-20",
+"price": 29
+},
+{
+"symbol": "KINO.JK",
+"type": "all_time_high",
+"date": "2016-07-19",
+"price": 7175
+},
+{
+"symbol": "KIOS.JK",
+"type": "all_time_high",
+"date": "2017-10-31",
+"price": 3147
+},
+{
+"symbol": "KJEN.JK",
+"type": "all_time_high",
+"date": "2019-09-10",
+"price": 2190
+},
+{
+"symbol": "KKGI.JK",
+"type": "all_time_high",
+"date": "2012-03-02",
+"price": 1632
+},
+{
+"symbol": "KKGI.JK",
+"type": "all_time_low",
+"date": "2006-02-07",
+"price": 4
+},
+{
+"symbol": "KLBF.JK",
+"type": "all_time_low",
+"date": "2003-12-30",
+"price": 36
+},
+{
+"symbol": "KMTR.JK",
+"type": "all_time_high",
+"date": "2017-06-21",
+"price": 1000
+},
+{
+"symbol": "KOBX.JK",
+"type": "all_time_high",
+"date": "2012-09-28",
+"price": 740
+},
+{
+"symbol": "KOIN.JK",
+"type": "all_time_high",
+"date": "2013-04-17",
+"price": 710
+},
+{
+"symbol": "KOIN.JK",
+"type": "all_time_low",
+"date": "2008-10-14",
+"price": 43
+},
+{
+"symbol": "KONI.JK",
+"type": "all_time_low",
+"date": "2010-06-22",
+"price": 25
+},
+{
+"symbol": "KOPI.JK",
+"type": "all_time_high",
+"date": "2007-04-23",
+"price": 13400
+},
+{
+"symbol": "KOPI.JK",
+"type": "all_time_low",
+"date": "2007-04-17",
+"price": 0
+},
+{
+"symbol": "KPAL.JK",
+"type": "all_time_high",
+"date": "2018-08-10",
+"price": 1250
+},
+{
+"symbol": "KPAS.JK",
+"type": "all_time_high",
+"date": "2018-12-13",
+"price": 785
+},
+{
+"symbol": "KPIG.JK",
+"type": "all_time_low",
+"date": "2002-10-15",
+"price": 2
+},
+{
+"symbol": "KRAH.JK",
+"type": "all_time_high",
+"date": "2017-03-22",
+"price": 3450
+},
+{
+"symbol": "KRAS.JK",
+"type": "all_time_high",
+"date": "2010-11-11",
+"price": 1437
+},
+{
+"symbol": "KREN.JK",
+"type": "all_time_high",
+"date": "2018-05-24",
+"price": 790
+},
+{
+"symbol": "KREN.JK",
+"type": "all_time_low",
+"date": "2003-01-13",
+"price": 2
+},
+{
+"symbol": "LAND.JK",
+"type": "all_time_high",
+"date": "2019-07-26",
+"price": 1810
+},
+{
+"symbol": "LAPD.JK",
+"type": "all_time_high",
+"date": "2008-09-08",
+"price": 375
+},
+{
+"symbol": "LCKM.JK",
+"type": "all_time_high",
+"date": "2018-01-23",
+"price": 940
+},
+{
+"symbol": "LEAD.JK",
+"type": "all_time_high",
+"date": "2014-09-01",
+"price": 1226
+},
+{
+"symbol": "LEAD.JK",
+"type": "all_time_low",
+"date": "2018-11-22",
+"price": 50
+},
+{
+"symbol": "LINK.JK",
+"type": "all_time_high",
+"date": "2014-10-01",
+"price": 7500
+},
+{
+"symbol": "LION.JK",
+"type": "all_time_high",
+"date": "2013-04-12",
+"price": 1600
+},
+{
+"symbol": "LION.JK",
+"type": "all_time_low",
+"date": "2002-09-03",
+"price": 57
+},
+{
+"symbol": "LMPI.JK",
+"type": "all_time_high",
+"date": "2013-10-23",
+"price": 830
+},
+{
+"symbol": "LMPI.JK",
+"type": "all_time_low",
+"date": "2002-11-20",
+"price": 30
+},
+{
+"symbol": "LMSH.JK",
+"type": "all_time_low",
+"date": "2003-03-17",
+"price": 27
+},
+{
+"symbol": "LPCK.JK",
+"type": "all_time_high",
+"date": "2015-03-02",
+"price": 11906
+},
+{
+"symbol": "LPCK.JK",
+"type": "all_time_low",
+"date": "2003-01-28",
+"price": 57
+},
+{
+"symbol": "LPGI.JK",
+"type": "all_time_low",
+"date": "2003-07-24",
+"price": 6
+},
+{
+"symbol": "LPIN.JK",
+"type": "all_time_low",
+"date": "2006-08-10",
+"price": 20
+},
+{
+"symbol": "LPKR.JK",
+"type": "all_time_high",
+"date": "2013-06-03",
+"price": 1468
+},
+{
+"symbol": "LPLI.JK",
+"type": "all_time_high",
+"date": "2005-02-22",
+"price": 4400
+},
+{
+"symbol": "LPPF.JK",
+"type": "all_time_high",
+"date": "2005-09-29",
+"price": 80000
+},
+{
+"symbol": "LPPF.JK",
+"type": "all_time_low",
+"date": "2005-12-08",
+"price": 134
+},
+{
+"symbol": "LPPS.JK",
+"type": "all_time_high",
+"date": "2013-05-31",
+"price": 395
+},
+{
+"symbol": "LPPS.JK",
+"type": "all_time_low",
+"date": "2003-02-17",
+"price": 20
+},
+{
+"symbol": "LRNA.JK",
+"type": "all_time_low",
+"date": "2018-06-20",
+"price": 80
+},
+{
+"symbol": "LSIP.JK",
+"type": "all_time_high",
+"date": "2012-04-13",
+"price": 3150
+},
+{
+"symbol": "LSIP.JK",
+"type": "all_time_low",
+"date": "2003-01-08",
+"price": 38
+},
+{
+"symbol": "LTLS.JK",
+"type": "all_time_high",
+"date": "2007-01-10",
+"price": 3275
+},
+{
+"symbol": "LTLS.JK",
+"type": "all_time_low",
+"date": "2003-01-08",
+"price": 65
+},
+{
+"symbol": "LUCK.JK",
+"type": "all_time_high",
+"date": "2019-07-26",
+"price": 2050
+},
+{
+"symbol": "MAIN.JK",
+"type": "all_time_high",
+"date": "2014-03-05",
+"price": 3715
+},
+{
+"symbol": "MAIN.JK",
+"type": "all_time_low",
+"date": "2008-06-10",
+"price": 12
+},
+{
+"symbol": "MAMI.JK",
+"type": "all_time_high",
+"date": "2019-12-04",
+"price": 406
+},
+{
+"symbol": "MAMI.JK",
+"type": "all_time_low",
+"date": "2002-08-26",
+"price": 8
+},
+{
+"symbol": "MAPB.JK",
+"type": "all_time_high",
+"date": "2017-07-03",
+"price": 3350
+},
+{
+"symbol": "MAPI.JK",
+"type": "all_time_low",
+"date": "2009-03-18",
+"price": 24
+},
+{
+"symbol": "MARK.JK",
+"type": "all_time_low",
+"date": "2017-07-21",
+"price": 79
+},
+{
+"symbol": "MASA.JK",
+"type": "all_time_low",
+"date": "2008-10-30",
+"price": 101
+},
+{
+"symbol": "MAYA.JK",
+"type": "all_time_low",
+"date": "2005-09-30",
+"price": 22
+},
+{
+"symbol": "MBAP.JK",
+"type": "all_time_low",
+"date": "2015-05-27",
+"price": 940
+},
+{
+"symbol": "MBTO.JK",
+"type": "all_time_high",
+"date": "2011-01-13",
+"price": 800
+},
+{
+"symbol": "MCOR.JK",
+"type": "all_time_high",
+"date": "2017-02-24",
+"price": 356
+},
+{
+"symbol": "MCOR.JK",
+"type": "all_time_low",
+"date": "2010-03-08",
+"price": 27
+},
+{
+"symbol": "MDIA.JK",
+"type": "all_time_high",
+"date": "2015-03-31",
+"price": 400
+},
+{
+"symbol": "MDKA.JK",
+"type": "all_time_low",
+"date": "2016-03-28",
+"price": 304
+},
+{
+"symbol": "MDKI.JK",
+"type": "all_time_high",
+"date": "2017-09-25",
+"price": 435
+},
+{
+"symbol": "MDLN.JK",
+"type": "all_time_high",
+"date": "2013-06-04",
+"price": 610
+},
+{
+"symbol": "MDLN.JK",
+"type": "all_time_low",
+"date": "2003-02-06",
+"price": 10
+},
+{
+"symbol": "MDRN.JK",
+"type": "all_time_high",
+"date": "2013-06-19",
+"price": 1090
+},
+{
+"symbol": "MEDC.JK",
+"type": "all_time_low",
+"date": "2016-02-12",
+"price": 127
+},
+{
+"symbol": "MEGA.JK",
+"type": "all_time_low",
+"date": "2005-09-30",
+"price": 142
+},
+{
+"symbol": "MERK.JK",
+"type": "all_time_high",
+"date": "2013-05-20",
+"price": 11775
+},
+{
+"symbol": "MERK.JK",
+"type": "all_time_low",
+"date": "2003-04-04",
+"price": 440
+},
+{
+"symbol": "MFIN.JK",
+"type": "all_time_low",
+"date": "2008-12-02",
+"price": 18
+},
+{
+"symbol": "MFMI.JK",
+"type": "all_time_low",
+"date": "2013-11-25",
+"price": 130
+},
+{
+"symbol": "MGRO.JK",
+"type": "all_time_high",
+"date": "2019-01-03",
+"price": 1125
+},
+{
+"symbol": "MGRO.JK",
+"type": "all_time_low",
+"date": "2018-07-18",
+"price": 308
+},
+{
+"symbol": "MICE.JK",
+"type": "all_time_high",
+"date": "2006-11-15",
+"price": 1020
+},
+{
+"symbol": "MICE.JK",
+"type": "all_time_low",
+"date": "2009-02-04",
+"price": 108
+},
+{
+"symbol": "MIDI.JK",
+"type": "all_time_low",
+"date": "2010-11-30",
+"price": 29
+},
+{
+"symbol": "MINA.JK",
+"type": "all_time_high",
+"date": "2019-09-18",
+"price": 2720
+},
+{
+"symbol": "MIRA.JK",
+"type": "all_time_high",
+"date": "2008-05-30",
+"price": 1370
+},
+{
+"symbol": "MITI.JK",
+"type": "all_time_high",
+"date": "2007-05-31",
+"price": 2337
+},
+{
+"symbol": "MKNT.JK",
+"type": "all_time_high",
+"date": "2018-02-14",
+"price": 380
+},
+{
+"symbol": "MKPI.JK",
+"type": "all_time_low",
+"date": "2011-05-03",
+"price": 2300
+},
+{
+"symbol": "MLBI.JK",
+"type": "all_time_high",
+"date": "2019-05-31",
+"price": 20550
+},
+{
+"symbol": "MLBI.JK",
+"type": "all_time_low",
+"date": "2002-02-08",
+"price": 225
+},
+{
+"symbol": "MLIA.JK",
+"type": "all_time_low",
+"date": "2003-03-12",
+"price": 21
+},
+{
+"symbol": "MLPL.JK",
+"type": "all_time_high",
+"date": "2014-10-01",
+"price": 1085
+},
+{
+"symbol": "MMLP.JK",
+"type": "all_time_high",
+"date": "2015-10-08",
+"price": 943
+},
+{
+"symbol": "MNCN.JK",
+"type": "all_time_high",
+"date": "2013-05-20",
+"price": 3675
+},
+{
+"symbol": "MOLI.JK",
+"type": "all_time_high",
+"date": "2018-09-03",
+"price": 1161
+},
+{
+"symbol": "MPMX.JK",
+"type": "all_time_high",
+"date": "2013-05-30",
+"price": 1600
+},
+{
+"symbol": "MPOW.JK",
+"type": "all_time_high",
+"date": "2017-07-10",
+"price": 650
+},
+{
+"symbol": "MPPA.JK",
+"type": "all_time_high",
+"date": "2015-02-20",
+"price": 4500
+},
+{
+"symbol": "MPRO.JK",
+"type": "all_time_low",
+"date": "2018-10-16",
+"price": 198
+},
+{
+"symbol": "MREI.JK",
+"type": "all_time_high",
+"date": "2016-05-31",
+"price": 9007
+},
+{
+"symbol": "MREI.JK",
+"type": "all_time_low",
+"date": "2006-08-25",
+"price": 72
+},
+{
+"symbol": "MSKY.JK",
+"type": "all_time_high",
+"date": "2013-05-17",
+"price": 2975
+},
+{
+"symbol": "MTDL.JK",
+"type": "all_time_low",
+"date": "2008-10-28",
+"price": 9
+},
+{
+"symbol": "MTFN.JK",
+"type": "all_time_high",
+"date": "2010-10-26",
+"price": 421
+},
+{
+"symbol": "MTLA.JK",
+"type": "all_time_low",
+"date": "2016-02-23",
+"price": 178
+},
+{
+"symbol": "MTPS.JK",
+"type": "all_time_high",
+"date": "2019-05-02",
+"price": 1950
+},
+{
+"symbol": "MTWI.JK",
+"type": "all_time_high",
+"date": "2017-10-23",
+"price": 831
+},
+{
+"symbol": "MYOH.JK",
+"type": "all_time_high",
+"date": "2012-03-14",
+"price": 5969
+},
+{
+"symbol": "MYOH.JK",
+"type": "all_time_low",
+"date": "2007-12-13",
+"price": 280
+},
+{
+"symbol": "MYOR.JK",
+"type": "all_time_high",
+"date": "2018-07-31",
+"price": 3240
+},
+{
+"symbol": "MYOR.JK",
+"type": "all_time_low",
+"date": "2001-11-13",
+"price": 9
+},
+{
+"symbol": "MYRX.JK",
+"type": "all_time_high",
+"date": "2018-02-13",
+"price": 194
+},
+{
+"symbol": "MYRX.JK",
+"type": "all_time_low",
+"date": "2003-07-18",
+"price": 1
+},
+{
+"symbol": "MYTX.JK",
+"type": "all_time_high",
+"date": "2012-10-31",
+"price": 412
+},
+{
+"symbol": "NASA.JK",
+"type": "all_time_high",
+"date": "2019-10-14",
+"price": 805
+},
+{
+"symbol": "NELY.JK",
+"type": "all_time_low",
+"date": "2016-09-14",
+"price": 72
+},
+{
+"symbol": "NICK.JK",
+"type": "all_time_low",
+"date": "2018-07-11",
+"price": 100
+},
+{
+"symbol": "NIKL.JK",
+"type": "all_time_high",
+"date": "2017-05-23",
+"price": 6700
+},
+{
+"symbol": "NIKL.JK",
+"type": "all_time_low",
+"date": "2015-11-10",
+"price": 50
+},
+{
+"symbol": "NIPS.JK",
+"type": "all_time_high",
+"date": "2015-06-01",
+"price": 695
+},
+{
+"symbol": "NIPS.JK",
+"type": "all_time_low",
+"date": "2002-10-09",
+"price": 12
+},
+{
+"symbol": "NIRO.JK",
+"type": "all_time_low",
+"date": "2017-12-21",
+"price": 54
+},
+{
+"symbol": "NISP.JK",
+"type": "all_time_low",
+"date": "2003-04-03",
+"price": 80
+},
+{
+"symbol": "NZIA.JK",
+"type": "all_time_high",
+"date": "2019-10-23",
+"price": 1295
+},
+{
+"symbol": "OASA.JK",
+"type": "all_time_low",
+"date": "2016-11-14",
+"price": 31
+},
+{
+"symbol": "OKAS.JK",
+"type": "all_time_high",
+"date": "2007-03-14",
+"price": 23100
+},
+{
+"symbol": "OKAS.JK",
+"type": "all_time_low",
+"date": "2016-11-03",
+"price": 50
+},
+{
+"symbol": "OMRE.JK",
+"type": "all_time_high",
+"date": "2018-01-19",
+"price": 1419
+},
+{
+"symbol": "OMRE.JK",
+"type": "all_time_low",
+"date": "2005-12-07",
+"price": 41
+},
+{
+"symbol": "PADI.JK",
+"type": "all_time_high",
+"date": "2017-09-28",
+"price": 1650
+},
+{
+"symbol": "PAMG.JK",
+"type": "all_time_high",
+"date": "2019-08-01",
+"price": 930
+},
+{
+"symbol": "PANS.JK",
+"type": "all_time_high",
+"date": "2014-07-10",
+"price": 5700
+},
+{
+"symbol": "PANS.JK",
+"type": "all_time_low",
+"date": "2001-11-06",
+"price": 45
+},
+{
+"symbol": "PBRX.JK",
+"type": "all_time_high",
+"date": "2019-08-12",
+"price": 586
+},
+{
+"symbol": "PBRX.JK",
+"type": "all_time_low",
+"date": "2009-02-16",
+"price": 12
+},
+{
+"symbol": "PBSA.JK",
+"type": "all_time_low",
+"date": "2019-11-01",
+"price": 69
+},
+{
+"symbol": "PCAR.JK",
+"type": "all_time_high",
+"date": "2018-12-28",
+"price": 5350
+},
+{
+"symbol": "PDES.JK",
+"type": "all_time_high",
+"date": "2018-12-21",
+"price": 1800
+},
+{
+"symbol": "PDES.JK",
+"type": "all_time_low",
+"date": "2009-02-05",
+"price": 53
+},
+{
+"symbol": "PEGE.JK",
+"type": "all_time_low",
+"date": "2005-06-24",
+"price": 53
+},
+{
+"symbol": "PEHA.JK",
+"type": "all_time_high",
+"date": "2019-01-03",
+"price": 3650
+},
+{
+"symbol": "PGAS.JK",
+"type": "all_time_high",
+"date": "2013-05-20",
+"price": 6450
+},
+{
+"symbol": "PGAS.JK",
+"type": "all_time_low",
+"date": "2004-10-04",
+"price": 215
+},
+{
+"symbol": "PGLI.JK",
+"type": "all_time_high",
+"date": "2002-01-23",
+"price": 700
+},
+{
+"symbol": "PGLI.JK",
+"type": "all_time_low",
+"date": "2003-01-06",
+"price": 25
+},
+{
+"symbol": "PICO.JK",
+"type": "all_time_high",
+"date": "2019-11-21",
+"price": 5575
+},
+{
+"symbol": "PICO.JK",
+"type": "all_time_low",
+"date": "2002-11-22",
+"price": 50
+},
+{
+"symbol": "PJAA.JK",
+"type": "all_time_high",
+"date": "2015-01-22",
+"price": 2875
+},
+{
+"symbol": "PJAA.JK",
+"type": "all_time_low",
+"date": "2008-12-04",
+"price": 320
+},
+{
+"symbol": "PKPK.JK",
+"type": "all_time_low",
+"date": "2015-08-24",
+"price": 50
+},
+{
+"symbol": "PLIN.JK",
+"type": "all_time_high",
+"date": "2019-06-13",
+"price": 5450
+},
+{
+"symbol": "PLIN.JK",
+"type": "all_time_low",
+"date": "2005-12-06",
+"price": 460
+},
+{
+"symbol": "PNBN.JK",
+"type": "all_time_low",
+"date": "2002-10-15",
+"price": 125
+},
+{
+"symbol": "PNBS.JK",
+"type": "all_time_high",
+"date": "2015-05-04",
+"price": 299
+},
+{
+"symbol": "PNIN.JK",
+"type": "all_time_low",
+"date": "2003-07-02",
+"price": 125
+},
+{
+"symbol": "PNLF.JK",
+"type": "all_time_low",
+"date": "2009-03-12",
+"price": 54
+},
+{
+"symbol": "PNSE.JK",
+"type": "all_time_high",
+"date": "2012-11-12",
+"price": 1560
+},
+{
+"symbol": "PNSE.JK",
+"type": "all_time_low",
+"date": "2005-09-19",
+"price": 89
+},
+{
+"symbol": "POLA.JK",
+"type": "all_time_high",
+"date": "2018-12-28",
+"price": 2200
+},
+{
+"symbol": "POLI.JK",
+"type": "all_time_high",
+"date": "2019-01-11",
+"price": 2650
+},
+{
+"symbol": "POLY.JK",
+"type": "all_time_high",
+"date": "2007-07-11",
+"price": 2640
+},
+{
+"symbol": "PORT.JK",
+"type": "all_time_low",
+"date": "2017-10-23",
+"price": 340
+},
+{
+"symbol": "POWR.JK",
+"type": "all_time_high",
+"date": "2016-08-05",
+"price": 1800
+},
+{
+"symbol": "PPRE.JK",
+"type": "all_time_high",
+"date": "2018-05-23",
+"price": 446
+},
+{
+"symbol": "PPRO.JK",
+"type": "all_time_high",
+"date": "2016-10-11",
+"price": 372
+},
+{
+"symbol": "PRAS.JK",
+"type": "all_time_high",
+"date": "2013-04-08",
+"price": 690
+},
+{
+"symbol": "PRAS.JK",
+"type": "all_time_low",
+"date": "2002-06-03",
+"price": 35
+},
+{
+"symbol": "PRDA.JK",
+"type": "all_time_low",
+"date": "2018-11-22",
+"price": 1995
+},
+{
+"symbol": "PRIM.JK",
+"type": "all_time_high",
+"date": "2018-07-25",
+"price": 1755
+},
+{
+"symbol": "PSAB.JK",
+"type": "all_time_low",
+"date": "2010-02-12",
+"price": 3
+},
+{
+"symbol": "PSDN.JK",
+"type": "all_time_high",
+"date": "2018-03-06",
+"price": 815
+},
+{
+"symbol": "PSDN.JK",
+"type": "all_time_low",
+"date": "2006-02-14",
+"price": 35
+},
+{
+"symbol": "PSSI.JK",
+"type": "all_time_low",
+"date": "2017-12-20",
+"price": 96
+},
+{
+"symbol": "PTBA.JK",
+"type": "all_time_high",
+"date": "2011-01-04",
+"price": 5200
+},
+{
+"symbol": "PTBA.JK",
+"type": "all_time_low",
+"date": "2003-02-28",
+"price": 95
+},
+{
+"symbol": "PTIS.JK",
+"type": "all_time_high",
+"date": "2011-07-15",
+"price": 1340
+},
+{
+"symbol": "PTPP.JK",
+"type": "all_time_high",
+"date": "2016-08-05",
+"price": 4609
+},
+{
+"symbol": "PTRO.JK",
+"type": "all_time_low",
+"date": "2002-09-30",
+"price": 11
+},
+{
+"symbol": "PTSN.JK",
+"type": "all_time_high",
+"date": "2019-01-02",
+"price": 746
+},
+{
+"symbol": "PTSN.JK",
+"type": "all_time_low",
+"date": "2016-03-15",
+"price": 17
+},
+{
+"symbol": "PTSP.JK",
+"type": "all_time_high",
+"date": "2016-03-31",
+"price": 9000
+},
+{
+"symbol": "PTSP.JK",
+"type": "all_time_low",
+"date": "2010-10-20",
+"price": 190
+},
+{
+"symbol": "PUDP.JK",
+"type": "all_time_low",
+"date": "2009-01-20",
+"price": 31
+},
+{
+"symbol": "PWON.JK",
+"type": "all_time_high",
+"date": "2019-06-20",
+"price": 815
+},
+{
+"symbol": "PWON.JK",
+"type": "all_time_low",
+"date": "2005-10-06",
+"price": 12
+},
+{
+"symbol": "PYFA.JK",
+"type": "all_time_low",
+"date": "2004-05-26",
+"price": 35
+},
+{
+"symbol": "PZZA.JK",
+"type": "all_time_high",
+"date": "2018-05-28",
+"price": 1465
+},
+{
+"symbol": "RAJA.JK",
+"type": "all_time_low",
+"date": "2003-01-22",
+"price": 2
+},
+{
+"symbol": "RALS.JK",
+"type": "all_time_high",
+"date": "2019-03-19",
+"price": 1875
+},
+{
+"symbol": "RBMS.JK",
+"type": "all_time_high",
+"date": "2018-03-27",
+"price": 388
+},
+{
+"symbol": "RBMS.JK",
+"type": "all_time_low",
+"date": "2003-02-18",
+"price": 19
+},
+{
+"symbol": "RDTX.JK",
+"type": "all_time_high",
+"date": "2001-05-09",
+"price": 1100
+},
+{
+"symbol": "RDTX.JK",
+"type": "all_time_low",
+"date": "2007-02-09",
+"price": 24
+},
+{
+"symbol": "RICY.JK",
+"type": "all_time_high",
+"date": "2007-07-31",
+"price": 890
+},
+{
+"symbol": "RIGS.JK",
+"type": "all_time_low",
+"date": "2016-01-18",
+"price": 122
+},
+{
+"symbol": "RISE.JK",
+"type": "all_time_low",
+"date": "2018-07-09",
+"price": 186
+},
+{
+"symbol": "RODA.JK",
+"type": "all_time_high",
+"date": "2019-04-08",
+"price": 910
+},
+{
+"symbol": "RODA.JK",
+"type": "all_time_low",
+"date": "2003-01-02",
+"price": 13
+},
+{
+"symbol": "ROTI.JK",
+"type": "all_time_high",
+"date": "2013-05-07",
+"price": 1860
+},
+{
+"symbol": "ROTI.JK",
+"type": "all_time_low",
+"date": "2010-06-30",
+"price": 278
+},
+{
+"symbol": "RUIS.JK",
+"type": "all_time_high",
+"date": "2007-05-04",
+"price": 570
+},
+{
+"symbol": "RUIS.JK",
+"type": "all_time_low",
+"date": "2007-01-10",
+"price": 37
+},
+{
+"symbol": "SAFE.JK",
+"type": "all_time_low",
+"date": "2003-04-04",
+"price": 45
+},
+{
+"symbol": "SATU.JK",
+"type": "all_time_high",
+"date": "2018-11-07",
+"price": 316
+},
+{
+"symbol": "SCCO.JK",
+"type": "all_time_low",
+"date": "2002-09-16",
+"price": 800
+},
+{
+"symbol": "SCMA.JK",
+"type": "all_time_high",
+"date": "2014-08-29",
+"price": 840
+},
+{
+"symbol": "SCMA.JK",
+"type": "all_time_low",
+"date": "2003-02-04",
+"price": 12
+},
+{
+"symbol": "SDMU.JK",
+"type": "all_time_high",
+"date": "2014-12-17",
+"price": 555
+},
+{
+"symbol": "SDPC.JK",
+"type": "all_time_low",
+"date": "2005-11-09",
+"price": 39
+},
+{
+"symbol": "SDRA.JK",
+"type": "all_time_low",
+"date": "2008-10-28",
+"price": 38
+},
+{
+"symbol": "SFAN.JK",
+"type": "all_time_low",
+"date": "2019-06-20",
+"price": 396
+},
+{
+"symbol": "SGRO.JK",
+"type": "all_time_low",
+"date": "2008-10-28",
+"price": 830
+},
+{
+"symbol": "SHID.JK",
+"type": "all_time_high",
+"date": "2019-01-18",
+"price": 5650
+},
+{
+"symbol": "SHID.JK",
+"type": "all_time_low",
+"date": "2001-12-13",
+"price": 55
+},
+{
+"symbol": "SHIP.JK",
+"type": "all_time_low",
+"date": "2016-06-16",
+"price": 157
+},
+{
+"symbol": "SIDO.JK",
+"type": "all_time_low",
+"date": "2015-08-24",
+"price": 208
+},
+{
+"symbol": "SILO.JK",
+"type": "all_time_low",
+"date": "2018-10-31",
+"price": 286
+},
+{
+"symbol": "SIMP.JK",
+"type": "all_time_high",
+"date": "2012-07-19",
+"price": 1480
+},
+{
+"symbol": "SINI.JK",
+"type": "all_time_low",
+"date": "2019-11-08",
+"price": 183
+},
+{
+"symbol": "SIPD.JK",
+"type": "all_time_low",
+"date": "2006-06-13",
+"price": 250
+},
+{
+"symbol": "SKBM.JK",
+"type": "all_time_high",
+"date": "2014-05-22",
+"price": 1650
+},
+{
+"symbol": "SKBM.JK",
+"type": "all_time_low",
+"date": "2012-09-28",
+"price": 155
+},
+{
+"symbol": "SKLT.JK",
+"type": "all_time_low",
+"date": "2007-08-28",
+"price": 6
+},
+{
+"symbol": "SKRN.JK",
+"type": "all_time_low",
+"date": "2019-05-14",
+"price": 72
+},
+{
+"symbol": "SMAR.JK",
+"type": "all_time_high",
+"date": "2013-06-27",
+"price": 11000
+},
+{
+"symbol": "SMAR.JK",
+"type": "all_time_low",
+"date": "2002-11-19",
+"price": 115
+},
+{
+"symbol": "SMBR.JK",
+"type": "all_time_high",
+"date": "2018-03-29",
+"price": 4250
+},
+{
+"symbol": "SMCB.JK",
+"type": "all_time_high",
+"date": "2013-04-05",
+"price": 3975
+},
+{
+"symbol": "SMCB.JK",
+"type": "all_time_low",
+"date": "2002-10-15",
+"price": 105
+},
+{
+"symbol": "SMDM.JK",
+"type": "all_time_low",
+"date": "2002-09-10",
+"price": 20
+},
+{
+"symbol": "SMDR.JK",
+"type": "all_time_low",
+"date": "2002-09-16",
+"price": 14
+},
+{
+"symbol": "SMGR.JK",
+"type": "all_time_high",
+"date": "2013-05-03",
+"price": 19096
+},
+{
+"symbol": "SMMA.JK",
+"type": "all_time_low",
+"date": "2003-04-09",
+"price": 54
+},
+{
+"symbol": "SMMT.JK",
+"type": "all_time_low",
+"date": "2009-05-04",
+"price": 12
+},
+{
+"symbol": "SMRA.JK",
+"type": "all_time_high",
+"date": "2015-05-20",
+"price": 1937
+},
+{
+"symbol": "SMRA.JK",
+"type": "all_time_low",
+"date": "2002-10-29",
+"price": 10
+},
+{
+"symbol": "SMSM.JK",
+"type": "all_time_low",
+"date": "2006-01-02",
+"price": 62
+},
+{
+"symbol": "SONA.JK",
+"type": "all_time_low",
+"date": "2002-10-15",
+"price": 40
+},
+{
+"symbol": "SOSS.JK",
+"type": "all_time_high",
+"date": "2018-11-19",
+"price": 2430
+},
+{
+"symbol": "SPMA.JK",
+"type": "all_time_low",
+"date": "2003-02-25",
+"price": 25
+},
+{
+"symbol": "SPTO.JK",
+"type": "all_time_high",
+"date": "2018-05-14",
+"price": 1300
+},
+{
+"symbol": "SQMI.JK",
+"type": "all_time_high",
+"date": "2012-03-20",
+"price": 1704
+},
+{
+"symbol": "SRSN.JK",
+"type": "all_time_high",
+"date": "2007-09-28",
+"price": 680
+},
+{
+"symbol": "SRSN.JK",
+"type": "all_time_low",
+"date": "2004-11-10",
+"price": 40
+},
+{
+"symbol": "SSIA.JK",
+"type": "all_time_low",
+"date": "2002-10-18",
+"price": 16
+},
+{
+"symbol": "SSTM.JK",
+"type": "all_time_low",
+"date": "2015-10-02",
+"price": 50
+},
+{
+"symbol": "STTP.JK",
+"type": "all_time_low",
+"date": "2006-01-26",
+"price": 110
+},
+{
+"symbol": "SULI.JK",
+"type": "all_time_high",
+"date": "2007-07-26",
+"price": 3305
+},
+{
+"symbol": "SULI.JK",
+"type": "all_time_low",
+"date": "2008-12-09",
+"price": 40
+},
+{
+"symbol": "SUPR.JK",
+"type": "all_time_low",
+"date": "2019-11-29",
+"price": 1270
+},
+{
+"symbol": "SURE.JK",
+"type": "all_time_high",
+"date": "2018-11-21",
+"price": 4570
+},
+{
+"symbol": "SURE.JK",
+"type": "all_time_low",
+"date": "2018-10-05",
+"price": 262
+},
+{
+"symbol": "SWAT.JK",
+"type": "all_time_high",
+"date": "2018-06-26",
+"price": 665
+},
+{
+"symbol": "TAMU.JK",
+"type": "all_time_high",
+"date": "2019-07-01",
+"price": 615
+},
+{
+"symbol": "TARA.JK",
+"type": "all_time_high",
+"date": "2018-08-31",
+"price": 985
+},
+{
+"symbol": "TAXI.JK",
+"type": "all_time_high",
+"date": "2013-09-19",
+"price": 1950
+},
+{
+"symbol": "TBIG.JK",
+"type": "all_time_low",
+"date": "2011-09-26",
+"price": 362
+},
+{
+"symbol": "TBLA.JK",
+"type": "all_time_high",
+"date": "2017-05-31",
+"price": 1564
+},
+{
+"symbol": "TBLA.JK",
+"type": "all_time_low",
+"date": "2006-07-18",
+"price": 118
+},
+{
+"symbol": "TBMS.JK",
+"type": "all_time_low",
+"date": "2002-09-11",
+"price": 45
+},
+{
+"symbol": "TCID.JK",
+"type": "all_time_high",
+"date": "2015-04-13",
+"price": 10000
+},
+{
+"symbol": "TCID.JK",
+"type": "all_time_low",
+"date": "2002-09-30",
+"price": 650
+},
+{
+"symbol": "TCPI.JK",
+"type": "all_time_low",
+"date": "2018-07-06",
+"price": 234
+},
+{
+"symbol": "TELE.JK",
+"type": "all_time_high",
+"date": "2017-07-03",
+"price": 1315
+},
+{
+"symbol": "TFCO.JK",
+"type": "all_time_low",
+"date": "2009-11-16",
+"price": 123
+},
+{
+"symbol": "TGKA.JK",
+"type": "all_time_low",
+"date": "2006-06-15",
+"price": 190
+},
+{
+"symbol": "TGRA.JK",
+"type": "all_time_high",
+"date": "2019-09-16",
+"price": 910
+},
+{
+"symbol": "TIFA.JK",
+"type": "all_time_low",
+"date": "2016-05-16",
+"price": 49
+},
+{
+"symbol": "TINS.JK",
+"type": "all_time_low",
+"date": "2001-11-13",
+"price": 17
+},
+{
+"symbol": "TIRA.JK",
+"type": "all_time_low",
+"date": "2000-11-30",
+"price": 90
+},
+{
+"symbol": "TIRT.JK",
+"type": "all_time_high",
+"date": "2000-06-12",
+"price": 1450
+},
+{
+"symbol": "TKIM.JK",
+"type": "all_time_high",
+"date": "2018-06-22",
+"price": 18450
+},
+{
+"symbol": "TKIM.JK",
+"type": "all_time_low",
+"date": "2001-03-20",
+"price": 72
+},
+{
+"symbol": "TLKM.JK",
+"type": "all_time_low",
+"date": "2004-09-29",
+"price": 810
+},
+{
+"symbol": "TMAS.JK",
+"type": "all_time_low",
+"date": "2007-02-09",
+"price": 1
+},
+{
+"symbol": "TMPO.JK",
+"type": "all_time_high",
+"date": "2001-01-09",
+"price": 546
+},
+{
+"symbol": "TMPO.JK",
+"type": "all_time_low",
+"date": "2005-11-24",
+"price": 38
+},
+{
+"symbol": "TNCA.JK",
+"type": "all_time_low",
+"date": "2018-09-25",
+"price": 97
+},
+{
+"symbol": "TOBA.JK",
+"type": "all_time_low",
+"date": "2016-02-24",
+"price": 99
+},
+{
+"symbol": "TOPS.JK",
+"type": "all_time_high",
+"date": "2018-07-11",
+"price": 1020
+},
+{
+"symbol": "TOTL.JK",
+"type": "all_time_high",
+"date": "2013-05-30",
+"price": 1700
+},
+{
+"symbol": "TOTL.JK",
+"type": "all_time_low",
+"date": "2008-10-29",
+"price": 50
+},
+{
+"symbol": "TOTO.JK",
+"type": "all_time_high",
+"date": "2015-11-12",
+"price": 730
+},
+{
+"symbol": "TOTO.JK",
+"type": "all_time_low",
+"date": "2004-05-24",
+"price": 17
+},
+{
+"symbol": "TOWR.JK",
+"type": "all_time_low",
+"date": "2010-03-08",
+"price": 22
+},
+{
+"symbol": "TPIA.JK",
+"type": "all_time_low",
+"date": "2009-03-30",
+"price": 73
+},
+{
+"symbol": "TPMA.JK",
+"type": "all_time_low",
+"date": "2016-09-02",
+"price": 110
+},
+{
+"symbol": "TRIM.JK",
+"type": "all_time_low",
+"date": "2002-10-14",
+"price": 38
+},
+{
+"symbol": "TRIS.JK",
+"type": "all_time_high",
+"date": "2012-08-29",
+"price": 520
+},
+{
+"symbol": "TRST.JK",
+"type": "all_time_high",
+"date": "2011-07-26",
+"price": 780
+},
+{
+"symbol": "TRST.JK",
+"type": "all_time_low",
+"date": "2001-03-22",
+"price": 55
+},
+{
+"symbol": "TRUS.JK",
+"type": "all_time_low",
+"date": "2003-02-10",
+"price": 62
+},
+{
+"symbol": "TSPC.JK",
+"type": "all_time_high",
+"date": "2013-05-31",
+"price": 4950
+},
+{
+"symbol": "TSPC.JK",
+"type": "all_time_low",
+"date": "2008-12-02",
+"price": 345
+},
+{
+"symbol": "TUGU.JK",
+"type": "all_time_high",
+"date": "2018-05-28",
+"price": 1925
+},
+{
+"symbol": "UCID.JK",
+"type": "all_time_high",
+"date": "2019-12-26",
+"price": 2030
+},
+{
+"symbol": "ULTJ.JK",
+"type": "all_time_low",
+"date": "2006-08-02",
+"price": 53
+},
+{
+"symbol": "UNIC.JK",
+"type": "all_time_low",
+"date": "2002-10-02",
+"price": 950
+},
+{
+"symbol": "UNSP.JK",
+"type": "all_time_high",
+"date": "2008-01-15",
+"price": 29500
+},
+{
+"symbol": "UNTR.JK",
+"type": "all_time_high",
+"date": "2018-01-24",
+"price": 40500
+},
+{
+"symbol": "UNTR.JK",
+"type": "all_time_low",
+"date": "2002-10-15",
+"price": 165
+},
+{
+"symbol": "UNVR.JK",
+"type": "all_time_high",
+"date": "2018-01-02",
+"price": 11620
+},
+{
+"symbol": "UNVR.JK",
+"type": "all_time_low",
+"date": "2003-09-03",
+"price": 605
+},
+{
+"symbol": "URBN.JK",
+"type": "all_time_high",
+"date": "2019-07-19",
+"price": 2560
+},
+{
+"symbol": "VICO.JK",
+"type": "all_time_high",
+"date": "2017-07-10",
+"price": 363
+},
+{
+"symbol": "VINS.JK",
+"type": "all_time_high",
+"date": "2017-05-09",
+"price": 580
+},
+{
+"symbol": "VINS.JK",
+"type": "all_time_low",
+"date": "2015-12-14",
+"price": 54
+},
+{
+"symbol": "VIVA.JK",
+"type": "all_time_high",
+"date": "2012-06-05",
+"price": 900
+},
+{
+"symbol": "VOKS.JK",
+"type": "all_time_low",
+"date": "2003-11-20",
+"price": 9
+},
+{
+"symbol": "VRNA.JK",
+"type": "all_time_low",
+"date": "2008-09-10",
+"price": 46
+},
+{
+"symbol": "WAPO.JK",
+"type": "all_time_high",
+"date": "2001-07-31",
+"price": 1375
+},
+{
+"symbol": "WAPO.JK",
+"type": "all_time_low",
+"date": "2002-10-14",
+"price": 15
+},
+{
+"symbol": "WEGE.JK",
+"type": "all_time_high",
+"date": "2019-04-18",
+"price": 434
+},
+{
+"symbol": "WEHA.JK",
+"type": "all_time_high",
+"date": "2007-07-26",
+"price": 634
+},
+{
+"symbol": "WICO.JK",
+"type": "all_time_high",
+"date": "2001-04-06",
+"price": 700
+},
+{
+"symbol": "WICO.JK",
+"type": "all_time_low",
+"date": "2006-08-31",
+"price": 21
+},
+{
+"symbol": "WIKA.JK",
+"type": "all_time_high",
+"date": "2014-12-30",
+"price": 3607
+},
+{
+"symbol": "WINS.JK",
+"type": "all_time_high",
+"date": "2014-09-11",
+"price": 1466
+},
+{
+"symbol": "WOMF.JK",
+"type": "all_time_high",
+"date": "2005-03-16",
+"price": 685
+},
+{
+"symbol": "WOMF.JK",
+"type": "all_time_low",
+"date": "2008-10-29",
+"price": 38
+},
+{
+"symbol": "WOOD.JK",
+"type": "all_time_high",
+"date": "2019-05-10",
+"price": 1025
+},
+{
+"symbol": "WOWS.JK",
+"type": "all_time_high",
+"date": "2019-11-08",
+"price": 605
+},
+{
+"symbol": "WSBP.JK",
+"type": "all_time_high",
+"date": "2016-10-31",
+"price": 645
+},
+{
+"symbol": "WTON.JK",
+"type": "all_time_high",
+"date": "2015-02-04",
+"price": 1440
+},
+{
+"symbol": "YULE.JK",
+"type": "all_time_low",
+"date": "2007-03-27",
+"price": 29
+},
+{
+"symbol": "ZBRA.JK",
+"type": "all_time_low",
+"date": "2006-07-12",
+"price": 28
+},
+{
+"symbol": "ZINC.JK",
+"type": "all_time_high",
+"date": "2019-04-24",
+"price": 645
+}
+]
+}

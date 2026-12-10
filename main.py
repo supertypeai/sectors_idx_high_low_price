@@ -1,7 +1,7 @@
-import yfinance as yf
 import pandas as pd
 from datetime import datetime, timedelta, date
 import argparse
+import json
 
 
 from dotenv import load_dotenv
@@ -9,7 +9,7 @@ from supabase import create_client
 import os
 
 import logging
-from imp import reload
+from importlib import reload
 
 # Initiate log file
 LOG_FILENAME = 'fetch_all_time_price.log'
@@ -21,16 +21,60 @@ def initiate_logging(LOG_FILENAME):
     logging.basicConfig(filename=LOG_FILENAME,level=logging.INFO, format=formatLOG)
     logging.info('Program started')
 
-def get_data(ticker):
-    # Fetch data from yahoo finance
-    stock = yf.Ticker(ticker).history(interval="1d",period="max",auto_adjust=False) 
+PAGE_SIZE = 1000
+OLDER_EXTREMES_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pre2020_extremes.json")
 
-    stock = stock.reset_index()
-    stock = stock.sort_values("Date")
-    stock = stock[["Date","High","Low"]]
-    stock["Date"] = pd.to_datetime(stock["Date"].dt.date)
+def fetch_all(query):
+    # PostgREST caps a response at 1000 rows, so page through an ordered query
+    rows = []
+    while True:
+        page = query.range(len(rows), len(rows) + PAGE_SIZE - 1).execute().data
+        rows += page
+        if len(page) < PAGE_SIZE:
+            return rows
+
+def clean_daily(rows):
+    # Drop days without trades (suspensions, reference prices) and non-positive prices
+    stock = pd.DataFrame(rows, columns=["date","high","low","volume"]).rename(columns={"date":"Date","high":"High","low":"Low"})
+    stock = stock.dropna()
+    stock = stock[(stock["High"] > 0) & (stock["Low"] > 0) & (stock["volume"] > 0)]
+    stock["Date"] = pd.to_datetime(stock["Date"])
 
     return stock
+
+def get_data(supabase, ticker):
+    # Use idx_daily_data so the windows match the price chart on the site
+    return clean_daily(fetch_all(supabase.table('idx_daily_data').select('date,high,low,volume').eq('symbol', ticker).order('date')))
+
+def load_older_extremes():
+    # Pre-2020 all time extremes, frozen on the split basis they had at basis_date
+    with open(OLDER_EXTREMES_FILE) as f:
+        data = json.load(f)
+    return data["basis_date"], pd.DataFrame(data["rows"])
+
+def fetch_applied_splits(supabase, basis_date):
+    # idx_daily_data only changes when the split job stamps applied_on, which can lag the ex-date
+    query = (supabase.table('idx_stock_split').select('symbol,date,split_ratio')
+             .gt('date', basis_date).not_.is_('applied_on', 'null').order('symbol').order('date'))
+    return pd.DataFrame(fetch_all(query), columns=['symbol','date','split_ratio'])
+
+def adjust_for_splits(older, splits):
+    # Apply splits that took effect after the basis date, so the frozen values follow the chart
+    splits = splits[splits['split_ratio'] > 0]
+    factor = splits.groupby('symbol')['split_ratio'].prod()
+    older = older.copy()
+    older['price'] = (older['price'] / older['symbol'].map(factor).fillna(1)).round().astype(int)
+    # Like the daily data, a zero price is not a trade (KOPI's seed low is 0, a tiny low can round to 0)
+    return older[older['price'] > 0]
+
+def keep_older_extremes(new_df, older):
+    # idx_daily_data starts at DAILY_START, so keep older all time extremes it cannot reproduce
+    m = new_df.merge(older, on=['symbol','type'], suffixes=('','_old'))
+    m = m[((m['type'] == 'all_time_high') & (m['price_old'] > m['price'])) |
+          ((m['type'] == 'all_time_low') & (m['price_old'] < m['price']))]
+    kept = m[['symbol','type','date_old','price_old']].rename(columns={'date_old':'date','price_old':'price'})
+    rest = new_df.merge(m[['symbol','type']], how='left', indicator=True).query('_merge == "left_only"').drop('_merge', axis=1)
+    return pd.concat([rest, kept], ignore_index=True)
 
 def get_all_time_price(stock):
     ## Find the max value in 'high' column and min value in 'low' column
@@ -50,7 +94,7 @@ def get_all_time_price(stock):
 
 def get_52w_price(stock):
     # Get 52_w_high and 52_w_low
-    start_date = (datetime.now() - timedelta(weeks=52))
+    start_date = (pd.Timestamp.now().normalize() - timedelta(weeks=52))
 
     ## Filter the DataFrame for rows within the last 52 weeks
     df_52w = stock[stock['Date'] >= start_date]
@@ -71,7 +115,7 @@ def get_52w_price(stock):
 
 def get_90d_price(stock):
     # Get 90_d_high and 90_d_low
-    start_date_week = (datetime.now() - timedelta(days=90))
+    start_date_week = (pd.Timestamp.now().normalize() - timedelta(days=90))
 
     ## Filter the DataFrame for rows within the last 52 weeks
     df_90d = stock[stock['Date'] >= start_date_week]
@@ -126,8 +170,7 @@ def main():
     args = parser.parse_args()
 
     # Get active company list
-    response = supabase.table('idx_active_company_profile').select('symbol').execute()
-    act_symbol = pd.DataFrame(response.data)
+    act_symbol = pd.DataFrame(fetch_all(supabase.table('idx_active_company_profile').select('symbol').order('symbol')))
     
     all_df = pd.DataFrame()
 
@@ -141,7 +184,7 @@ def main():
 # Fetch historical all time price data for every stock
     for i in act_symbol["symbol"]:
         try:        
-            stock = get_data(i)
+            stock = get_data(supabase, i)
             stock_high, stock_low = get_all_time_price(stock)
             price_52w_high, price_52w_low = get_52w_price(stock)
             price_90d_high, price_90d_low = get_90d_price(stock)
@@ -164,9 +207,12 @@ def main():
             print(f"🔴🔴Error for stock {i}🔴🔴")
 
     # Collect existing all time price data
-    response = supabase.table('idx_all_time_price').select('*').execute()
-    at_price_hist = pd.DataFrame(response.data)
-    
+    at_price_hist = pd.DataFrame(fetch_all(supabase.table('idx_all_time_price').select('*').order('symbol').order('type')))
+
+    basis_date, older = load_older_extremes()
+    splits = fetch_applied_splits(supabase, basis_date)
+    all_df = keep_older_extremes(all_df, adjust_for_splits(older, splits))
+
     # Remove unchanged all time price data
     update_df = pd.merge(
         all_df, 
