@@ -11299,3 +11299,15 @@
 2026-12-25 09:58:22,293 - ERROR: $POOL.JK: possibly delisted; no timezone found
 2026-12-25 09:58:22,511 - ERROR: $POSA.JK: possibly delisted; no timezone found
 2026-12-25 09:58:24,096 - INFO: 0 data are updated on 2026-12-25, the stocks are []
+2026-12-25 11:17:14,156 - INFO: Program started
+2026-12-25 11:17:18,325 - ERROR: HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: PURE.JK"}}}
+2026-12-25 11:17:18,612 - ERROR: $PURE.JK: possibly delisted; no timezone found
+2026-12-25 11:17:21,770 - ERROR: HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: RIMO.JK"}}}
+2026-12-25 11:17:21,833 - ERROR: $RIMO.JK: possibly delisted; no timezone found
+2026-12-25 11:17:24,578 - ERROR: $SCPI.JK: possibly delisted; no timezone found
+2026-12-25 11:17:26,313 - ERROR: $SIMA.JK: possibly delisted; no timezone found
+2026-12-25 11:17:29,319 - ERROR: $SMRU.JK: possibly delisted; no timezone found
+2026-12-25 11:17:35,746 - ERROR: $TECH.JK: possibly delisted; no timezone found
+2026-12-25 11:17:39,366 - ERROR: $TRAM.JK: possibly delisted; no timezone found
+2026-12-25 11:17:39,869 - ERROR: $TRIO.JK: possibly delisted; no timezone found
+2026-12-25 11:17:49,127 - INFO: 0 data are updated on 2026-12-25, the stocks are []
