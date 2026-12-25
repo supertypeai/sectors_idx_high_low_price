@@ -11271,3 +11271,31 @@
 2026-12-24 17:07:07,788 - ERROR: $POOL.JK: possibly delisted; no timezone found
 2026-12-24 17:07:08,373 - ERROR: $POSA.JK: possibly delisted; no timezone found
 2026-12-24 17:07:10,382 - INFO: 0 data are updated on 2026-12-24, the stocks are []
+2026-12-25 09:56:44,148 - INFO: Program started
+2026-12-25 09:56:53,969 - ERROR: HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ARMY.JK"}}}
+2026-12-25 09:56:54,043 - ERROR: $ARMY.JK: possibly delisted; no timezone found
+2026-12-25 09:57:08,774 - ERROR: $BOSS.JK: possibly delisted; no price data found  (1d 1928-01-19 -> 2026-12-25)
+2026-12-25 09:57:11,372 - ERROR: HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: BTEL.JK"}}}
+2026-12-25 09:57:11,440 - ERROR: $BTEL.JK: possibly delisted; no timezone found
+2026-12-25 09:57:14,560 - ERROR: $CBMF.JK: possibly delisted; no timezone found
+2026-12-25 09:57:18,581 - ERROR: $CPRI.JK: possibly delisted; no timezone found
+2026-12-25 09:57:20,979 - ERROR: $DEAL.JK: possibly delisted; no price data found  (1d 1928-01-19 -> 2026-12-25)
+2026-12-25 09:57:28,422 - ERROR: $ETWA.JK: possibly delisted; no price data found  (1d 1928-01-19 -> 2026-12-25)
+2026-12-25 09:57:31,052 - ERROR: $GAMA.JK: possibly delisted; no timezone found
+2026-12-25 09:57:37,080 - ERROR: $HKMU.JK: possibly delisted; no timezone found
+2026-12-25 09:57:37,509 - ERROR: $HOME.JK: possibly delisted; no timezone found
+2026-12-25 09:57:37,852 - ERROR: $HOTL.JK: possibly delisted; no timezone found
+2026-12-25 09:57:40,056 - ERROR: $IIKP.JK: possibly delisted; no timezone found
+2026-12-25 09:57:41,393 - INFO: 0 data are updated on 2026-12-25, the stocks are []
+2026-12-25 09:57:41,916 - INFO: Program started
+2026-12-25 09:57:50,716 - ERROR: HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: JSKY.JK"}}}
+2026-12-25 09:57:50,787 - ERROR: $JSKY.JK: possibly delisted; no timezone found
+2026-12-25 09:57:52,641 - ERROR: HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: KBRI.JK"}}}
+2026-12-25 09:57:52,710 - ERROR: $KBRI.JK: possibly delisted; no timezone found
+2026-12-25 09:58:00,857 - ERROR: $MAGP.JK: possibly delisted; no timezone found
+2026-12-25 09:58:05,498 - ERROR: $META.JK: possibly delisted; no timezone found
+2026-12-25 09:58:14,991 - ERROR: $NUSA.JK: possibly delisted; no timezone found
+2026-12-25 09:58:15,524 - ERROR: $OCAP.JK: possibly delisted; no timezone found
+2026-12-25 09:58:22,293 - ERROR: $POOL.JK: possibly delisted; no timezone found
+2026-12-25 09:58:22,511 - ERROR: $POSA.JK: possibly delisted; no timezone found
+2026-12-25 09:58:24,096 - INFO: 0 data are updated on 2026-12-25, the stocks are []
